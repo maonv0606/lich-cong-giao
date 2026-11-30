@@ -7,7 +7,6 @@ Tạo file lịch iCalendar (.ics) cho người Công Giáo với đầy đủ b
 
 import os
 import re
-import uuid
 from datetime import datetime, date, timedelta, timezone
 
 # ==============================================================================
@@ -298,7 +297,9 @@ def generate_ics(events, output_filename="catholic_calendar.ics"):
         end_date = ev["date"] + timedelta(days=1)
         end_date_str = end_date.strftime("%Y%m%d")
         
-        uid = f"catholic-{start_date_str}-{uuid.uuid4().hex[:8]}@phungvu.vn"
+        # Một sự kiện mỗi ngày: giữ UID ổn định khi tạo lại feed để lịch
+        # đăng ký cập nhật sự kiện cũ thay vì coi đó là sự kiện mới.
+        uid = f"catholic-{start_date_str}@phungvu.vn"
         
         event_lines = [
             "BEGIN:VEVENT",
@@ -320,30 +321,29 @@ def generate_ics(events, output_filename="catholic_calendar.ics"):
                     "BEGIN:VALARM",
                     "ACTION:DISPLAY",
                     f"DESCRIPTION:Ngày mai: {escape_ics_text(ev['summary'])}",
-                    "TRIGGER:-P1D",  # iOS & Google Calendar default to 1 day before
+                    # Sự kiện cả ngày bắt đầu lúc 00:00 theo múi giờ thiết bị.
+                    "TRIGGER;RELATED=START:-PT4H",  # 20:00 hôm trước
                     "END:VALARM"
                 ])
             
-            # Nhắc sáng ngày lễ (Bắt đầu ngày lễ, chuẩn RFC tương thích 100% Google Calendar & iOS)
+            # Nhắc lúc 07:00, tức 7 giờ sau đầu ngày của sự kiện cả ngày.
             if REMIND_MORNING_OF_FEAST:
                 event_lines.extend([
                     "BEGIN:VALARM",
                     "ACTION:DISPLAY",
                     f"DESCRIPTION:Hôm nay: {escape_ics_text(ev['summary'])}",
-                    "TRIGGER:-PT0M",
+                    "TRIGGER;RELATED=START:PT7H",
                     "END:VALARM"
                 ])
 
         event_lines.append("END:VEVENT")
 
-        # Fold lines and add
-        for el in event_lines:
-            lines.append(fold_ics_line(el))
+        lines.extend(event_lines)
 
     lines.append("END:VCALENDAR")
 
-    final_ics_content = "\r\n".join(lines) + "\r\n"
-    with open(output_filename, "w", encoding="utf-8") as f:
+    final_ics_content = "\r\n".join(fold_ics_line(line) for line in lines) + "\r\n"
+    with open(output_filename, "w", encoding="utf-8", newline="") as f:
         f.write(final_ics_content)
         
     print(f"Đã tạo thành công file: {output_filename}")

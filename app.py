@@ -952,7 +952,8 @@ async def handle_index(request):
 async def handle_ics(request):
     if not os.path.exists(ICS_FILE):
         reload_events()
-    with open(ICS_FILE, "r", encoding="utf-8") as f:
+    # Giữ nguyên CRLF của iCalendar khi phục vụ feed qua HTTP.
+    with open(ICS_FILE, "rb") as f:
         content = f.read()
     
     headers = {
@@ -960,7 +961,7 @@ async def handle_ics(request):
         "Content-Disposition": 'inline; filename="catholic_calendar.ics"',
         "Cache-Control": "no-cache, no-store, must-revalidate"
     }
-    return web.Response(text=content, headers=headers)
+    return web.Response(body=content, headers=headers)
 
 async def handle_api_events(request):
     global current_events

@@ -21,6 +21,20 @@ Khi người dùng mở trang Web trên điện thoại:
 
 ---
 
+## 🔔 Khi Apple Calendar không hiện thông báo
+
+Link `.ics`/`webcal://` cung cấp sự kiện và thời điểm nhắc; người dùng vẫn cần cho phép thông báo trên thiết bị:
+
+1. Mở **Lịch → Danh sách lịch → ⓘ cạnh Lịch Phụng Vụ Công Giáo → bật Cảnh báo sự kiện (Event Alerts)**. Xem [hướng dẫn Apple về cảnh báo lịch đăng ký](https://support.apple.com/guide/iphone/iph3d1110d4/ios).
+2. Vào **Cài đặt → Thông báo → Lịch**, bật **Cho phép thông báo** và chọn âm thanh, biểu ngữ. Kiểm tra mục **Tùy chỉnh thông báo → Sự kiện sắp tới**. Xem [hướng dẫn thông báo Lịch của Apple](https://support.apple.com/guide/iphone/iphdafdf98a1/ios).
+3. Kiểm tra chế độ Tập trung nếu thông báo vẫn bị ẩn hoặc im lặng.
+
+Feed hiện chỉ đưa **Lễ Trọng và Lễ Buộc** vào điện thoại; các ngày khác chỉ hiển thị trên web. Mỗi sự kiện trong feed có hai `VALARM`: **20:00 hôm trước** (`-PT4H`) và **07:00 ngày lễ** (`PT7H`), tính từ 00:00 của sự kiện cả ngày theo múi giờ thiết bị. Trên thiết bị dùng múi giờ Việt Nam, đây là giờ Việt Nam. Cách tính dựa trên [RFC 5545, mục 3.8.6.3](https://datatracker.ietf.org/doc/html/rfc5545#section-3.8.6.3).
+
+Sau khi cập nhật mã nguồn, khởi động lại máy chủ để tạo lại `/calendar.ics`. Apple Calendar có thể cần thời gian tải lại lịch đăng ký; cập nhật feed không đồng nghĩa có thông báo ngay. Nếu lịch vẫn dùng dữ liệu cũ, hủy đăng ký **riêng bộ lịch này** rồi thêm lại và bật Cảnh báo sự kiện. Bản sửa chuyển sang UID cố định theo ngày; thêm lại lịch cũng giúp loại bỏ sự kiện cũ nếu xuất hiện trùng trong lần chuyển đổi này. Cần thử trên iPhone với một sự kiện có thời điểm nhắc còn ở tương lai để xác nhận thông báo thực tế.
+
+---
+
 ## 🚀 Cách Chạy Web Server
 
 ### Khởi chạy nhanh bằng Python:
