@@ -192,9 +192,16 @@ class NotificationTestFeedTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(response.status, 200)
             self.assertEqual(response.content_type, 'text/calendar')
             body = await response.read()
-            self.assertEqual(body.count(b'BEGIN:VEVENT'), 1)
-            self.assertEqual(body.count(b'BEGIN:VALARM'), 2)
-            self.assertEqual(self.alarm_times(body), [started + timedelta(minutes=5), started + timedelta(minutes=10)])
+            self.assertIn('Bản 2', html)
+            self.assertIn('13:19:00 30/11/2026', html)
+            self.assertEqual(body.count(b'BEGIN:VEVENT'), 2)
+            self.assertEqual(body.count(b'BEGIN:VALARM'), 3)
+            blocks = body.split(b'BEGIN:VEVENT')[1:]
+            self.assertEqual([block.count(b'BEGIN:VALARM') for block in blocks], [1, 2])
+            self.assertEqual(body.count(b'TRIGGER;RELATED=START:-PT'), 3)
+            self.assertNotIn(b'METHOD:', body)
+            self.assertIn(b'DTSTART;VALUE=DATE:20261201', body)
+            self.assertEqual(self.alarm_times(body), [started + timedelta(minutes=minutes) for minutes in (5, 7, 10)])
             self.assertNotIn(b'\n', body.replace(b'\r\n', b''))
             self.assertTrue(all(len(line) <= 75 for line in body.split(b'\r\n')))
             # A calendar refresh must not move the alerts to another future time.
@@ -211,11 +218,12 @@ class NotificationTestFeedTests(unittest.IsolatedAsyncioTestCase):
                 response = await client.get('/calendar-test.ics' + query)
                 self.assertEqual(response.status, 400)
 
-    async def test_two_alarms_across_midnight_keep_their_intended_times(self):
+    async def test_future_event_dates_and_alert_times_survive_midnight(self):
         started = datetime(2026, 12, 31, 23, 52, 0, tzinfo=VIETNAM)
         body = build_test_calendar(int(started.timestamp()))
-        self.assertIn(b'DTSTART;VALUE=DATE:20270101', body)
-        self.assertEqual(self.alarm_times(body), [started + timedelta(minutes=5), started + timedelta(minutes=10)])
+        self.assertIn(b'DTSTART;VALUE=DATE:20270102', body)
+        self.assertEqual(body.count(b'TRIGGER;RELATED=START:-PT'), 3)
+        self.assertEqual(self.alarm_times(body), [started + timedelta(minutes=minutes) for minutes in (5, 7, 10)])
 
 
 if __name__ == "__main__":

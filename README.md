@@ -47,13 +47,18 @@ Sau khi cập nhật mã nguồn, khởi động lại máy chủ để tạo l�
 
 ### Link thử trên cùng server
 
-Sau khi deploy, mở **`https://lich-cong-giao-bn2u.onrender.com/calendar-test`** trên iPhone và bấm **Đăng ký lịch thử trên iPhone**. Trang này tạo một link riêng dạng `webcal://lich-cong-giao-bn2u.onrender.com/calendar-test.ics?start=...`, chứa **một sự kiện cả ngày với hai cảnh báo**, lần lượt sau **5 và 10 phút tính từ lúc mở trang thử**. Giờ cụ thể hiển thị trên trang và trong ghi chú sự kiện.
+Sau khi deploy, mở **`https://lich-cong-giao-bn2u.onrender.com/calendar-test?v=2`** trên iPhone. Kiểm tra tiêu đề **Thử thông báo — Bản 2** rồi bấm **Đăng ký lịch thử trên iPhone**. Trang tạo link riêng dạng `webcal://lich-cong-giao-bn2u.onrender.com/calendar-test.ics?start=...&v=2`, chứa **hai sự kiện cả ngày đều chưa bắt đầu**, với ba lần nhắc tính từ lúc mở trang:
+
+- **A — Đối chứng một cảnh báo:** sau 5 phút.
+- **B — Một sự kiện hai cảnh báo:** sau 7 và 10 phút.
+
+Các sự kiện nằm ở ngày sau ngày có cảnh báo cuối cùng, nên mọi cảnh báo đều nhắc trước khi sự kiện bắt đầu, kể cả khi thử sát nửa đêm. Giờ nhắc cụ thể hiển thị trên trang và trong ghi chú. Đây là phép thử đối chứng, chưa xác nhận nguyên nhân khiến iPhone không báo ở phiên bản trước.
 
 - Bật ngày giờ tự động, dùng múi giờ Việt Nam và bật Cảnh báo sự kiện cho riêng lịch thử. Không đổi ngày giờ máy để thử.
 - Mỗi link có giờ nhắc và UID cố định; tải lại cùng link `.ics` không dời giờ báo hoặc tạo lượt thử mới. Mở lại `/calendar-test` khi muốn tạo một lượt khác.
-- Chỉ cập nhật giờ nhắc của sự kiện thử để kiểm tra nhanh cơ chế hai cảnh báo; phép thử này không thay thế việc kiểm chứng giờ 20:00/07:00 thực tế của lịch lễ trọng.
+- Bản thử V2 là feed iCalendar thuần, không có `METHOD:PUBLISH`, giống lịch thử ban đầu đã nhận được thông báo. Phép thử này chưa kiểm chứng cảnh báo sau khi sự kiện bắt đầu (07:00) của lịch chính. Nếu cả A và B đều báo, vẫn chưa đủ để xác định thay đổi nào đã giúp nhận thông báo; cần đối chiếu thêm trước khi sửa lịch chính.
 - Hai route thử không ghi file, không thay đổi `/calendar.ics` và không thêm sự kiện vào lịch chính. Đường dẫn `/calendar-test.ics` thiếu tham số `start` trả về 400 để tránh việc tự tạo lại cảnh báo khi Apple đồng bộ.
-- Sau khi thử, hủy đăng ký riêng lịch **THỬ - Lịch Phụng Vụ (2 thông báo)**.
+- Sau khi thử, hủy đăng ký riêng lịch **THỬ V2 - Lịch Phụng Vụ (đối chứng)**. Có thể hủy lịch thử phiên bản cũ để tránh nhầm kết quả; giữ nguyên lịch lễ trọng.
 
 ---
 

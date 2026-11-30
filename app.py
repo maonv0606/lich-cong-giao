@@ -1057,10 +1057,13 @@ async def handle_ics(request):
 async def handle_calendar_test_page(request):
     started = datetime.now(timezone.utc).replace(microsecond=0)
     start_timestamp = int(started.timestamp())
-    subscribe_url = f"webcal://{request.host}/calendar-test.ics?start={start_timestamp}"
-    first = (started + timedelta(minutes=5)).astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
+    subscribe_url = f"webcal://{request.host}/calendar-test.ics?start={start_timestamp}&v=2"
+    control = (started + timedelta(minutes=5)).astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
+    first = (started + timedelta(minutes=7)).astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
     second = (started + timedelta(minutes=10)).astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
     html = TEST_HTML.replace("{{FIRST}}", first).replace("{{SECOND}}", second)
+    event_day = ((started + timedelta(minutes=10)).astimezone(VIETNAM).date() + timedelta(days=1)).strftime("%d/%m/%Y")
+    html = html.replace("{{CONTROL}}", control).replace("{{EVENT_DAY}}", event_day)
     html = html.replace("{{SUBSCRIBE_URL}}", escape(subscribe_url, quote=True))
     return web.Response(text=html, content_type="text/html", headers={"Cache-Control": "no-store"})
 
