@@ -1,6 +1,14 @@
 # Lịch Phụng Vụ Công Giáo - Web App Tự Động Thêm Vào Lịch (iOS & Android)
 
-Hệ thống Web App giúp người dùng thông thường **chỉ cần vào trang Web trên điện thoại và bấm 1 Chạm** là toàn bộ ngày lễ Công giáo sẽ được tự động thêm vào ứng dụng Lịch của **iPhone (Apple Calendar)** hoặc **Android (Google Calendar)** kèm chuông báo nhắc lễ.
+Hệ thống Web App giúp người dùng **vào trang Web trên điện thoại và đăng ký lịch** trên **iPhone (Apple Calendar)** hoặc **Android (Google Calendar)** kèm thời điểm nhắc lễ.
+
+## Dữ liệu lịch năm 2027
+
+Feed `/calendar.ics` hiện chỉ có **25 sự kiện năm 2027**: **24 ngày được đánh dấu T (Lễ trọng)** trong [lịch Việt Nam của GCatholic](https://gcatholic.org/calendar/2027/VN-D-vi), cộng **Chúa Nhật Phục Sinh 28/03/2027**. Sáu ngày Bát Nhật Phục Sinh từ 29/03 đến 03/04 nằm trong 24 ngày có ký hiệu T. Toàn bộ sự kiện năm 2026 đã được bỏ khỏi dữ liệu.
+
+Theo đúng bản lịch nguồn, Truyền Tin ở **05/04**, Thăng Thiên ở **06/05** (thứ Năm), Đức Mẹ Mân Côi ở **03/10**, và các Thánh Tử Đạo Việt Nam ở **14/11**. Chưa bổ sung bài đọc hoặc màu áo cho dữ liệu mới này.
+
+Dữ liệu đầu vào nằm trong `raw_calendar_data.txt`. Chạy `python3 generate_calendar.py` để tạo `catholic_calendar.ics`; máy chủ cũng tạo lại file khi khởi động. Đường dẫn đăng ký `/calendar.ics` giữ nguyên khi thay năm hoặc cập nhật dữ liệu. Mỗi sự kiện có hai nhắc lễ: **20:00 hôm trước** và **07:00 ngày lễ**, theo múi giờ thiết bị.
 
 ---
 
@@ -29,7 +37,7 @@ Link `.ics`/`webcal://` cung cấp sự kiện và thời điểm nhắc; ngư�
 2. Vào **Cài đặt → Thông báo → Lịch**, bật **Cho phép thông báo** và chọn âm thanh, biểu ngữ. Kiểm tra mục **Tùy chỉnh thông báo → Sự kiện sắp tới**. Xem [hướng dẫn thông báo Lịch của Apple](https://support.apple.com/guide/iphone/iphdafdf98a1/ios).
 3. Kiểm tra chế độ Tập trung nếu thông báo vẫn bị ẩn hoặc im lặng.
 
-Feed hiện chỉ đưa **Lễ Trọng và Lễ Buộc** vào điện thoại; các ngày khác chỉ hiển thị trên web. Mỗi sự kiện trong feed có hai `VALARM`: **20:00 hôm trước** (`-PT4H`) và **07:00 ngày lễ** (`PT7H`), tính từ 00:00 của sự kiện cả ngày theo múi giờ thiết bị. Trên thiết bị dùng múi giờ Việt Nam, đây là giờ Việt Nam. Cách tính dựa trên [RFC 5545, mục 3.8.6.3](https://datatracker.ietf.org/doc/html/rfc5545#section-3.8.6.3).
+Feed hiện đưa **Lễ Trọng và Chúa Nhật Phục Sinh** năm 2027 vào điện thoại. Mỗi sự kiện trong feed có hai `VALARM`: **20:00 hôm trước** (`-PT4H`) và **07:00 ngày lễ** (`PT7H`), tính từ 00:00 của sự kiện cả ngày theo múi giờ thiết bị. Trên thiết bị dùng múi giờ Việt Nam, đây là giờ Việt Nam. Cách tính dựa trên [RFC 5545, mục 3.8.6.3](https://datatracker.ietf.org/doc/html/rfc5545#section-3.8.6.3).
 
 Sau khi cập nhật mã nguồn, khởi động lại máy chủ để tạo lại `/calendar.ics`. Apple Calendar có thể cần thời gian tải lại lịch đăng ký; cập nhật feed không đồng nghĩa có thông báo ngay. Nếu lịch vẫn dùng dữ liệu cũ, hủy đăng ký **riêng bộ lịch này** rồi thêm lại và bật Cảnh báo sự kiện. Bản sửa chuyển sang UID cố định theo ngày; thêm lại lịch cũng giúp loại bỏ sự kiện cũ nếu xuất hiện trùng trong lần chuyển đổi này. Cần thử trên iPhone với một sự kiện có thời điểm nhắc còn ở tương lai để xác nhận thông báo thực tế.
 
@@ -54,11 +62,11 @@ Máy chủ sẽ chạy tại: **`http://localhost:8080`** (hoặc địa chỉ I
    - Hiển thị danh sách các ngày lễ theo thẻ trực quan.
    - Phân loại rõ màu sắc: Đỏ (Lễ Trọng / Lễ Buộc), Xanh dương (Lễ Kính), Xanh lá (Lễ Nhớ).
    - Bộ lọc theo từng tháng (Tất cả, T10, T11, T12).
-   - Hiển thị đầy đủ bài đọc Lời Chúa (Cựu Ước, Đáp Ca, Thư Tông Đồ, Tin Mừng) và màu áo phụng vụ.
-3. **Khu vực Quản trị (Admin) ngay trên Web**:
-   - Ở cuối trang có mục: *⚙️ Quản trị viên: Cập nhật / Thêm danh sách ngày lễ mới*.
-   - Bạn chỉ cần dán dữ liệu ngày lễ các tháng tiếp theo (hoặc năm 2027) vào ô văn bản và bấm **"Lưu & Cập Nhật Lịch"**.
-   - Toàn bộ người dùng đã đăng ký lịch sẽ tự động nhận được dữ liệu mới mà không cần thao tác lại!
+   - Hiển thị bài đọc và màu áo phụng vụ nếu dữ liệu đầu vào có cung cấp.
+3. **Cập nhật danh sách ngày lễ**:
+   - Sửa `raw_calendar_data.txt`, mỗi sự kiện gồm ngày `d/m/yyyy`, thứ, tên lễ và dòng `Lễ trọng`.
+   - Triển khai dữ liệu mới và khởi động lại ứng dụng để tạo lại file lịch.
+   - Người dùng đã đăng ký cùng link sẽ nhận dữ liệu mới khi ứng dụng Lịch đồng bộ lại.
 
 ---
 

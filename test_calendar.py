@@ -81,6 +81,36 @@ class CalendarHTTPTests(unittest.IsolatedAsyncioTestCase):
                     self.assertTrue(all(len(line) <= 75 for line in body.split(b"\r\n")))
                     self.assertEqual(body.count(b"BEGIN:VALARM"), 2 * len(events))
 
+    async def test_2027_feed_and_preview_have_the_same_25_events(self):
+        expected_dates = {
+            '20270101', '20270103', '20270319', '20270328', '20270329',
+            '20270330', '20270331', '20270401', '20270402', '20270403',
+            '20270405', '20270506', '20270516', '20270523', '20270530',
+            '20270604', '20270624', '20270629', '20270815', '20271003',
+            '20271101', '20271114', '20271121', '20271208', '20271225',
+        }
+        async with TestClient(TestServer(app.make_app())) as client:
+            response = await client.get('/calendar.ics')
+            self.assertEqual(response.status, 200)
+            feed = await response.text()
+            dates = re.findall(r'^DTSTART;VALUE=DATE:(\d{8})\r?$', feed, re.M)
+            self.assertEqual(len(dates), 25)
+            self.assertEqual(set(dates), expected_dates)
+            self.assertEqual(feed.count('TRIGGER;RELATED=START:-PT4H'), 25)
+            self.assertEqual(feed.count('TRIGGER;RELATED=START:PT7H'), 25)
+            events_response = await client.get('/api/events')
+            self.assertEqual(events_response.status, 200)
+            events = await events_response.json()
+            preview_dates = [datetime.strptime(ev['date_str'], '%d/%m/%Y').strftime('%Y%m%d')
+                             for ev in events]
+            self.assertEqual(len(preview_dates), 25)
+            self.assertEqual(set(preview_dates), expected_dates)
+            titles = {ev['date_str']: ev['clean_title'] for ev in events}
+            self.assertEqual(titles['28/3/2027'], 'Chúa Nhật Lễ Phục Sinh')
+            self.assertEqual(titles['5/4/2027'], 'Lễ Truyền Tin')
+            self.assertEqual(titles['6/5/2027'], 'Lễ Thăng Thiên')
+            self.assertIn('Dũng Lạc', titles['14/11/2027'])
+
 
 if __name__ == "__main__":
     unittest.main()

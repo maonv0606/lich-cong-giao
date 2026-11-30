@@ -24,7 +24,7 @@ REMIND_ORDINARY_DAYS = False
 
 # Tên bộ lịch hiển thị trên iPhone/Android
 CALENDAR_NAME = "Lịch Phụng Vụ Công Giáo"
-CALENDAR_DESC = "Lịch các ngày Lễ Trọng, Lễ Kính, Lễ Nhớ và Bài Đọc Lời Chúa"
+CALENDAR_DESC = "Lịch các ngày Lễ Trọng và Chúa Nhật Phục Sinh tại Việt Nam"
 
 # ==============================================================================
 # BẢNG THUẬT NGỮ PHỤNG VỤ
@@ -353,7 +353,7 @@ def generate_ics(events, output_filename="catholic_calendar.ics"):
 def main():
     import sys
     input_file = "raw_calendar_data.txt"
-    output_file = "catholic_calendar_2026.ics"
+    output_file = "catholic_calendar.ics"
 
     if len(sys.argv) > 1:
         input_file = sys.argv[1]

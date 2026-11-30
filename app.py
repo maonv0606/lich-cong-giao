@@ -13,7 +13,7 @@ from generate_calendar import parse_catholic_data, parse_event_details, generate
 
 PORT = 8080
 DATA_FILE = "raw_calendar_data.txt"
-ICS_FILE = "catholic_calendar_2026.ics"
+ICS_FILE = "catholic_calendar.ics"
 
 def reload_events():
     if os.path.exists(DATA_FILE):
@@ -39,34 +39,34 @@ INDEX_HTML = r"""<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <!-- SEO & Primary Meta Tags -->
-  <title>Lịch Phụng Vụ Công Giáo 2026 - Đồng Bộ iPhone & Android</title>
-  <meta name="title" content="Lịch Phụng Vụ Công Giáo 2026 - Đồng Bộ iPhone & Android">
+  <title>Lịch Phụng Vụ Công Giáo 2027 - Đồng Bộ iPhone & Android</title>
+  <meta name="title" content="Lịch Phụng Vụ Công Giáo 2027 - Đồng Bộ iPhone & Android">
   <meta name="description" content="Đồng bộ tự động 1 chạm các ngày Lễ Trọng, Lễ Buộc, Lễ Kính và Bài Đọc Lời Chúa vào ứng dụng Lịch iPhone, iPad và Android. Có chuông thông báo nhắc lễ.">
-  <meta name="keywords" content="lịch công giáo, lịch phụng vụ 2026, đồng bộ lịch iphone, google calendar công giáo, bài đọc lời chúa, lễ trọng, lễ buộc">
+  <meta name="keywords" content="lịch công giáo, lịch phụng vụ 2027, đồng bộ lịch iphone, google calendar công giáo, bài đọc lời chúa, lễ trọng, lễ buộc">
   <meta name="author" content="Giáo Hội Công Giáo Việt Nam">
   <meta name="robots" content="index, follow">
 
   <!-- Open Graph / Facebook / Messenger / Zalo -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{PUBLIC_BASE_URL}}/">
-  <meta property="og:title" content="Lịch Phụng Vụ Công Giáo 2026 - Đồng Bộ iPhone & Android">
+  <meta property="og:title" content="Lịch Phụng Vụ Công Giáo 2027 - Đồng Bộ iPhone & Android">
   <meta property="og:description" content="Đồng bộ tự động 1 chạm các ngày Lễ Trọng, Lễ Buộc, Lễ Kính và Bài Đọc Lời Chúa vào ứng dụng Lịch iPhone & Android kèm chuông nhắc lễ.">
   <meta property="og:image" content="{{PUBLIC_BASE_URL}}/static/images/social_card.jpg">
   <meta property="og:image:secure_url" content="{{PUBLIC_BASE_URL}}/static/images/social_card.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1376">
   <meta property="og:image:height" content="768">
-  <meta property="og:image:alt" content="Lịch Phụng Vụ Công Giáo - Năm Phụng Vụ 2026">
+  <meta property="og:image:alt" content="Lịch Phụng Vụ Công Giáo - Năm Phụng Vụ 2027">
   <meta property="og:site_name" content="Lịch Phụng Vụ Công Giáo">
   <meta property="og:locale" content="vi_VN">
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="{{PUBLIC_BASE_URL}}/">
-  <meta name="twitter:title" content="Lịch Phụng Vụ Công Giáo 2026 - Đồng Bộ iPhone & Android">
+  <meta name="twitter:title" content="Lịch Phụng Vụ Công Giáo 2027 - Đồng Bộ iPhone & Android">
   <meta name="twitter:description" content="Đồng bộ tự động 1 chạm các ngày Lễ Trọng, Lễ Buộc, Lễ Kính và Bài Đọc Lời Chúa vào ứng dụng Lịch iPhone & Android kèm chuông nhắc lễ.">
   <meta name="twitter:image" content="{{PUBLIC_BASE_URL}}/static/images/social_card.jpg">
-  <meta name="twitter:image:alt" content="Lịch Phụng Vụ Công Giáo 2026">
+  <meta name="twitter:image:alt" content="Lịch Phụng Vụ Công Giáo 2027">
 
   <!-- Apple & Mobile Browser Meta -->
   <meta name="theme-color" content="#7D1A25">
@@ -629,7 +629,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
         <path d="M11 2h2v7h7v2h-7v11h-2V11H4V9h7V2z"/>
       </svg>
-      <span>Giáo Hội Công Giáo Việt Nam • Năm Phụng Vụ 2026</span>
+      <span>Giáo Hội Công Giáo Việt Nam • Năm Phụng Vụ 2027</span>
     </div>
     <div class="font-switcher">
       <span class="font-switcher-label">Kiểu chữ:</span>
