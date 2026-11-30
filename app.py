@@ -11,7 +11,7 @@ import urllib.parse
 from datetime import datetime, timedelta, timezone
 from html import escape
 from aiohttp import web
-from calendar_notification_test import TEST_HTML, VIETNAM, build_test_calendar
+from calendar_notification_test import TEST_HTML, VIETNAM, build_test_calendar, build_timed_test_calendar
 from generate_calendar import parse_catholic_data, parse_event_details, generate_ics
 from web_calendar import WEB_DATA_FILE, load_web_events
 
@@ -1057,13 +1057,10 @@ async def handle_ics(request):
 async def handle_calendar_test_page(request):
     started = datetime.now(timezone.utc).replace(microsecond=0)
     start_timestamp = int(started.timestamp())
-    subscribe_url = f"webcal://{request.host}/calendar-test.ics?start={start_timestamp}&v=2"
-    control = (started + timedelta(minutes=5)).astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
-    first = (started + timedelta(minutes=7)).astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
-    second = (started + timedelta(minutes=10)).astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
-    html = TEST_HTML.replace("{{FIRST}}", first).replace("{{SECOND}}", second)
-    event_day = ((started + timedelta(minutes=10)).astimezone(VIETNAM).date() + timedelta(days=1)).strftime("%d/%m/%Y")
-    html = html.replace("{{CONTROL}}", control).replace("{{EVENT_DAY}}", event_day)
+    subscribe_url = f"webcal://{request.host}/calendar-test.ics?start={start_timestamp}&v=3"
+    event_start = (started + timedelta(minutes=15)).astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
+    alarm_time = (started + timedelta(minutes=10)).astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
+    html = TEST_HTML.replace("{{EVENT_START}}", event_start).replace("{{ALARM_TIME}}", alarm_time)
     html = html.replace("{{SUBSCRIBE_URL}}", escape(subscribe_url, quote=True))
     return web.Response(text=html, content_type="text/html", headers={"Cache-Control": "no-store"})
 
@@ -1071,7 +1068,8 @@ async def handle_calendar_test_page(request):
 async def handle_calendar_test_ics(request):
     try:
         start_timestamp = int(request.query["start"])
-        content = build_test_calendar(start_timestamp)
+        builder = {"2": build_test_calendar, "3": build_timed_test_calendar}[request.query.get("v", "2")]
+        content = builder(start_timestamp)
     except (KeyError, ValueError, OverflowError, OSError):
         raise web.HTTPBadRequest(text="Mở /calendar-test để tạo link thử với giờ nhắc mới.")
     return web.Response(body=content, headers={

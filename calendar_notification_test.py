@@ -9,6 +9,7 @@ VIETNAM = ZoneInfo("Asia/Ho_Chi_Minh")
 
 
 def build_test_calendar(start_timestamp):
+    """Keep V2 links reproducible for existing test subscriptions."""
     started = datetime.fromtimestamp(start_timestamp, timezone.utc)
     alarms = [started + timedelta(minutes=minutes) for minutes in (5, 7, 10)]
     # All event start dates are in the future, including when alerts cross midnight.
@@ -57,11 +58,44 @@ def build_test_calendar(start_timestamp):
     return ("\r\n".join(fold_ics_line(line) for line in lines) + "\r\n").encode("utf-8")
 
 
+def build_timed_test_calendar(start_timestamp):
+    """V3: one future timed event with exactly one reminder before its start."""
+    created = datetime.fromtimestamp(start_timestamp, timezone.utc)
+    event_start = created + timedelta(minutes=15)
+    event_end = event_start + timedelta(minutes=15)
+    alarm_at = event_start - timedelta(minutes=5)
+    display_start = event_start.astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
+    display_alarm = alarm_at.astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
+    description = (
+        f"Bắt đầu: {display_start}. Cảnh báo: {display_alarm}, trước sự kiện 5 phút. "
+        "Giờ Việt Nam. Đây là phép thử đăng ký bằng webcal, dùng ngày giờ tự động. "
+        "Bật Cảnh báo sự kiện cho riêng lịch THỬ V3."
+    )
+    lines = [
+        "BEGIN:VCALENDAR", "VERSION:2.0",
+        "PRODID:-//Catholic Calendar Vietnam//EN", "CALSCALE:GREGORIAN",
+        "X-WR-CALNAME:THỬ V3 - Một sự kiện có giờ",
+        f"X-WR-CALDESC:{escape_ics_text(description)}",
+        "X-WR-TIMEZONE:Asia/Ho_Chi_Minh",
+        "BEGIN:VEVENT", f"UID:catholic-test-v3-timed-{start_timestamp}@phungvu.vn",
+        f"DTSTAMP:{created:%Y%m%dT%H%M%SZ}",
+        f"DTSTART:{event_start:%Y%m%dT%H%M%SZ}",
+        f"DTEND:{event_end:%Y%m%dT%H%M%SZ}",
+        "SUMMARY:THỬ V3 - Nhắc trước sự kiện 5 phút",
+        f"DESCRIPTION:{escape_ics_text(description)}",
+        "STATUS:CONFIRMED", "TRANSP:TRANSPARENT",
+        "BEGIN:VALARM", "ACTION:DISPLAY",
+        f"DESCRIPTION:{escape_ics_text(f'THỬ V3: cảnh báo lúc {display_alarm} (giờ Việt Nam)')}",
+        "TRIGGER;RELATED=START:-PT5M", "END:VALARM", "END:VEVENT", "END:VCALENDAR",
+    ]
+    return ("\r\n".join(fold_ics_line(line) for line in lines) + "\r\n").encode("utf-8")
+
+
 TEST_HTML = """<!doctype html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Thử thông báo V2 - Lịch Phụng Vụ</title>
+<title>Thử thông báo V3 - Lịch Phụng Vụ</title>
 <style>
 body{margin:0;background:#f8f5f0;color:#25221d;font:16px/1.65 system-ui,sans-serif}
 main{max-width:560px;margin:40px auto;padding:24px;background:white;border:1px solid #e5dfd5;border-radius:16px}
@@ -71,18 +105,16 @@ a:focus-visible{outline:3px solid #b88a37;outline-offset:4px}
 li+li{margin-top:8px}.note{font-size:14px;color:#615a50}
 @media(max-width:620px){main{margin:20px 12px;padding:20px}}
 </style></head><body><main>
-<h1>Thử thông báo — Bản 2</h1>
-<p>Lịch thử có <strong>hai sự kiện cả ngày ở ngày {{EVENT_DAY}}</strong>, nhưng các cảnh báo sẽ đến theo giờ bên dưới. Lịch lễ trọng đang đăng ký của bạn giữ nguyên.</p>
+<h1>Thử thông báo — Bản 3</h1>
+<p>Một sự kiện có giờ bắt đầu cụ thể và chỉ một cảnh báo trước 5 phút. Lịch lễ trọng đang đăng ký của bạn giữ nguyên.</p>
+<p><strong>Sự kiện bắt đầu:</strong> {{EVENT_START}} (giờ Việt Nam), sau khoảng 15 phút từ lúc mở trang.</p>
+<p><strong>Thông báo dự kiến:</strong> {{ALARM_TIME}} (giờ Việt Nam), sau khoảng 10 phút từ lúc mở trang.</p>
 <ol>
 <li>Bật <strong>Đặt ngày giờ tự động</strong>, dùng múi giờ Việt Nam. Không chỉnh ngày giờ máy để thử.</li>
-<li>Bấm đăng ký ngay, rồi bật <strong>Cảnh báo sự kiện</strong> cho lịch “THỬ V2 - Lịch Phụng Vụ”.</li>
-<li>Ghi nhận ba lần nhắc theo giờ Việt Nam:
-<ul><li><strong>A — Đối chứng:</strong> {{CONTROL}} (sau khoảng 5 phút).</li>
-<li><strong>B — Cảnh báo 1:</strong> {{FIRST}} (sau khoảng 7 phút).</li>
-<li><strong>B — Cảnh báo 2:</strong> {{SECOND}} (sau khoảng 10 phút).</li></ul></li>
+<li>Bấm nút bên dưới. iPhone phải hiện <strong>Đăng ký</strong>. Nếu hiện “Thêm tất cả”, bạn đang nhập file; hãy báo lại vì đó là cách thêm khác.</li>
+<li>Bật <strong>Cảnh báo sự kiện</strong> cho riêng lịch “THỬ V3 - Một sự kiện có giờ”, rồi chờ đúng giờ thông báo ghi trên trang.</li>
 </ol>
-<a class="subscribe" href="{{SUBSCRIBE_URL}}">Đăng ký lịch thử trên iPhone</a>
+<a class="subscribe" href="{{SUBSCRIBE_URL}}">Đăng ký lịch thử V3 trên iPhone</a>
 <p class="note">Nếu đã qua giờ nhắc, hãy <a href="/calendar-test">mở lại trang này</a> để tạo lượt thử mới. Mỗi lượt giữ nguyên giờ nhắc khi đồng bộ lại. Thử xong, hủy đăng ký riêng lịch thử.</p>
-<p class="note">Nếu A báo nhưng B không báo hoặc chỉ báo một lần, hãy ghi nhận đúng kết quả để so sánh cách iPhone xử lý một và hai cảnh báo. Các trường hợp còn lại chưa đủ để xác định nguyên nhân.</p>
-<p class="note">Đây là phép thử cảnh báo trước khi sự kiện bắt đầu, chưa kiểm chứng được giờ nhắc sau khi bắt đầu ngày lễ (07:00) của lịch chính.</p>
+<p class="note">Phép thử này chỉ kiểm tra thông báo qua lịch đăng ký với một sự kiện có giờ và một cảnh báo. Sau khi xác nhận báo được mới kiểm tra tiếp sự kiện cả ngày hoặc hai cảnh báo.</p>
 </main></body></html>"""
