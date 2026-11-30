@@ -45,6 +45,16 @@ Feed hiện đưa **Lễ Trọng và Chúa Nhật Phục Sinh** năm 2027 vào �
 
 Sau khi cập nhật mã nguồn, khởi động lại máy chủ để tạo lại `/calendar.ics`. Apple Calendar có thể cần thời gian tải lại lịch đăng ký; cập nhật feed không đồng nghĩa có thông báo ngay. Nếu lịch vẫn dùng dữ liệu cũ, hủy đăng ký **riêng bộ lịch này** rồi thêm lại và bật Cảnh báo sự kiện. Bản sửa chuyển sang UID cố định theo ngày; thêm lại lịch cũng giúp loại bỏ sự kiện cũ nếu xuất hiện trùng trong lần chuyển đổi này. Cần thử trên iPhone với một sự kiện có thời điểm nhắc còn ở tương lai để xác nhận thông báo thực tế.
 
+### Link thử trên cùng server
+
+Sau khi deploy, mở **`https://lich-cong-giao-bn2u.onrender.com/calendar-test`** trên iPhone và bấm **Đăng ký lịch thử trên iPhone**. Trang này tạo một link riêng dạng `webcal://lich-cong-giao-bn2u.onrender.com/calendar-test.ics?start=...`, chứa **một sự kiện cả ngày với hai cảnh báo**, lần lượt sau **5 và 10 phút tính từ lúc mở trang thử**. Giờ cụ thể hiển thị trên trang và trong ghi chú sự kiện.
+
+- Bật ngày giờ tự động, dùng múi giờ Việt Nam và bật Cảnh báo sự kiện cho riêng lịch thử. Không đổi ngày giờ máy để thử.
+- Mỗi link có giờ nhắc và UID cố định; tải lại cùng link `.ics` không dời giờ báo hoặc tạo lượt thử mới. Mở lại `/calendar-test` khi muốn tạo một lượt khác.
+- Chỉ cập nhật giờ nhắc của sự kiện thử để kiểm tra nhanh cơ chế hai cảnh báo; phép thử này không thay thế việc kiểm chứng giờ 20:00/07:00 thực tế của lịch lễ trọng.
+- Hai route thử không ghi file, không thay đổi `/calendar.ics` và không thêm sự kiện vào lịch chính. Đường dẫn `/calendar-test.ics` thiếu tham số `start` trả về 400 để tránh việc tự tạo lại cảnh báo khi Apple đồng bộ.
+- Sau khi thử, hủy đăng ký riêng lịch **THỬ - Lịch Phụng Vụ (2 thông báo)**.
+
 ---
 
 ## 🚀 Cách Chạy Web Server

@@ -8,7 +8,10 @@ Thiết kế theo chuẩn xuất bản Phụng Vụ cổ điển & hiện đại
 import os
 import json
 import urllib.parse
+from datetime import datetime, timedelta, timezone
+from html import escape
 from aiohttp import web
+from calendar_notification_test import TEST_HTML, VIETNAM, build_test_calendar
 from generate_calendar import parse_catholic_data, parse_event_details, generate_ics
 from web_calendar import WEB_DATA_FILE, load_web_events
 
@@ -1050,6 +1053,30 @@ async def handle_ics(request):
     }
     return web.Response(body=content, headers=headers)
 
+
+async def handle_calendar_test_page(request):
+    started = datetime.now(timezone.utc).replace(microsecond=0)
+    start_timestamp = int(started.timestamp())
+    subscribe_url = f"webcal://{request.host}/calendar-test.ics?start={start_timestamp}"
+    first = (started + timedelta(minutes=5)).astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
+    second = (started + timedelta(minutes=10)).astimezone(VIETNAM).strftime("%H:%M:%S %d/%m/%Y")
+    html = TEST_HTML.replace("{{FIRST}}", first).replace("{{SECOND}}", second)
+    html = html.replace("{{SUBSCRIBE_URL}}", escape(subscribe_url, quote=True))
+    return web.Response(text=html, content_type="text/html", headers={"Cache-Control": "no-store"})
+
+
+async def handle_calendar_test_ics(request):
+    try:
+        start_timestamp = int(request.query["start"])
+        content = build_test_calendar(start_timestamp)
+    except (KeyError, ValueError, OverflowError, OSError):
+        raise web.HTTPBadRequest(text="Mở /calendar-test để tạo link thử với giờ nhắc mới.")
+    return web.Response(body=content, headers={
+        "Content-Type": "text/calendar; charset=utf-8",
+        "Content-Disposition": 'inline; filename="calendar-test.ics"',
+        "Cache-Control": "no-store",
+    })
+
 async def handle_api_events(request):
     global current_events
     serialized = []
@@ -1079,6 +1106,8 @@ def make_app():
     app.router.add_static('/static/', path='static', name='static')
     app.router.add_get('/', handle_index)
     app.router.add_get('/calendar.ics', handle_ics)
+    app.router.add_get('/calendar-test', handle_calendar_test_page)
+    app.router.add_get('/calendar-test.ics', handle_calendar_test_ics)
     app.router.add_get('/api/events', handle_api_events)
     return app
 

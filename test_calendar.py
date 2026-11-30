@@ -1,7 +1,7 @@
 import re
 import tempfile
 import unittest
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
 
@@ -10,6 +10,7 @@ from aiohttp.test_utils import TestClient, TestServer
 import app
 import generate_calendar as calendar
 from web_calendar import GCatholicParser, import_calendar
+from calendar_notification_test import VIETNAM, build_test_calendar
 
 
 class CalendarFeedTests(unittest.TestCase):
@@ -162,6 +163,59 @@ class WebCalendarImportTests(unittest.TestCase):
     def test_incomplete_source_is_rejected_before_replacing_web_data(self):
         with self.assertRaisesRegex(ValueError, 'every date'):
             import_calendar('<table><tr id="0101"><td>1</td></tr></table>')
+
+
+class NotificationTestFeedTests(unittest.IsolatedAsyncioTestCase):
+    def alarm_times(self, body):
+        content = body.decode('utf-8')
+        day = datetime.strptime(re.search(r'DTSTART;VALUE=DATE:(\d{8})', content)[1], '%Y%m%d')
+        midnight = day.replace(tzinfo=VIETNAM)
+        offsets = re.findall(r'TRIGGER;RELATED=START:(-?)PT(\d+)H(\d+)M(\d+)S', content)
+        return [midnight + (-1 if sign else 1) * timedelta(hours=int(hours), minutes=int(minutes), seconds=int(seconds))
+                for sign, hours, minutes, seconds in offsets]
+
+    async def test_page_creates_fixed_test_link_and_both_alarms_use_real_time(self):
+        started = datetime(2026, 11, 30, 6, 12, 0, tzinfo=timezone.utc)
+        async with TestClient(TestServer(app.make_app())) as client:
+            before = await (await client.get('/calendar.ics')).read()
+            with patch('app.datetime', wraps=datetime) as clock:
+                clock.now.return_value = started
+                page = await client.get('/calendar-test')
+                html = await page.text()
+            self.assertEqual(page.status, 200)
+            self.assertIn('webcal://', html)
+            self.assertIn('calendar-test.ics?start=', html)
+            self.assertIn('13:17:00 30/11/2026', html)
+            timestamp = re.search(r'calendar-test\.ics\?start=(\d+)', html)[1]
+            self.assertEqual(int(timestamp), int(started.timestamp()))
+            response = await client.get('/calendar-test.ics?start=' + timestamp)
+            self.assertEqual(response.status, 200)
+            self.assertEqual(response.content_type, 'text/calendar')
+            body = await response.read()
+            self.assertEqual(body.count(b'BEGIN:VEVENT'), 1)
+            self.assertEqual(body.count(b'BEGIN:VALARM'), 2)
+            self.assertEqual(self.alarm_times(body), [started + timedelta(minutes=5), started + timedelta(minutes=10)])
+            self.assertNotIn(b'\n', body.replace(b'\r\n', b''))
+            self.assertTrue(all(len(line) <= 75 for line in body.split(b'\r\n')))
+            # A calendar refresh must not move the alerts to another future time.
+            repeated = await (await client.get('/calendar-test.ics?start=' + timestamp)).read()
+            self.assertEqual(body, repeated)
+            self.assertEqual(before, await (await client.get('/calendar.ics')).read())
+
+    async def test_new_session_has_a_new_uid_and_invalid_links_are_rejected(self):
+        async with TestClient(TestServer(app.make_app())) as client:
+            first = await (await client.get('/calendar-test.ics?start=1796020000')).text()
+            second = await (await client.get('/calendar-test.ics?start=1796020060')).text()
+            self.assertNotEqual(re.search(r'UID:(.+)', first)[1], re.search(r'UID:(.+)', second)[1])
+            for query in ('', '?start=invalid', '?start=999999999999999999999999999'):
+                response = await client.get('/calendar-test.ics' + query)
+                self.assertEqual(response.status, 400)
+
+    async def test_two_alarms_across_midnight_keep_their_intended_times(self):
+        started = datetime(2026, 12, 31, 23, 52, 0, tzinfo=VIETNAM)
+        body = build_test_calendar(int(started.timestamp()))
+        self.assertIn(b'DTSTART;VALUE=DATE:20270101', body)
+        self.assertEqual(self.alarm_times(body), [started + timedelta(minutes=5), started + timedelta(minutes=10)])
 
 
 if __name__ == "__main__":
