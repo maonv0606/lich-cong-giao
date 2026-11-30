@@ -1,0 +1,5693 @@
+{
+  "year": 2027,
+  "source_url": "https://gcatholic.org/calendar/2027/VN-D-vi",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Thánh Ma-ri-a, Ðức Mẹ Chúa Trời",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Thánh Ba-xi-li-ô Cả và thánh Ghê-gô-ri-ô Na-di-en, giám mục, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Chúa Hiển Linh",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Hai sau Lễ Hiển Linh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Ba sau Lễ Hiển Linh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Tư sau Lễ Hiển Linh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Năm sau Lễ Hiển Linh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Rây-mun-đô Pê-nha-pho, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu sau Lễ Hiển Linh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy sau Lễ Hiển Linh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Chúa Giê-su Chịu Phép Rửa",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Hi-la-ri-ô, giám mục, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Pha-bi-a-nô, giáo hoàng, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        },
+        {
+          "title": "Thánh Xê-bát-ti-a-nô, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh A-nê, trinh nữ, tử đạo",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Vinh-sơn, phó tế, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-23",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-24",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Phao-lô, tông đồ trở lại",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Ti-mô-thê và thánh Ti-tô, giám mục",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh An-giê-la Mê-ri-si, trinh nữ",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Tô-ma A-qui-nô, linh mục, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-29",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-30",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-31",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-01",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-02",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Dâng Chúa Giê-su Trong Đền Thánh",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-03",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh An-ga-ri-ô, giám mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Bơ-la-xi-ô, giám mục, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-04",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-05",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh A-ga-ta, trinh nữ, tử đạo",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-06",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Tết Nguyên Đán",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Phao-lô Mi-ki và các bạn, tử đạo",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-07",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Kính Nhớ Tổ Tiên Và Ông Bà Cha Mẹ",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Chúa Nhật thứ Năm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-08",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Năm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Hoá Công Ăn Việc Làm",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-sep-phi-na Ba-khi-ta, trinh nữ",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Giê-rô-ni-mô Ê-mi-li-a-ni",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-09",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Năm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-10",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Tư Lễ Tro",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Năm sau Thứ Tư Lễ Tro",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Đức Mẹ Lộ-đức",
+          "rank_code": "n*",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-12",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu sau Thứ Tư Lễ Tro",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-13",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy sau Thứ Tư Lễ Tro",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-14",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Nhất Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-15",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Nhất Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-16",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Nhất Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-17",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Nhất Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Bảy thánh lập dòng Tôi Tớ Đức Mẹ",
+          "rank_code": "n*",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-18",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Nhất Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-19",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Nhất Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-20",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Nhất Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-21",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-22",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Lập tông tòa thánh Phê-rô",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-23",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Hai Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Pô-li-cáp, giám mục, tử đạo",
+          "rank_code": "n*",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-24",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Hai Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-25",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Hai Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-26",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Hai Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-27",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Hai Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Ghê-gô-ri-ô thành Narek, viện phụ, tiến sĩ Hội Thánh",
+          "rank_code": "n*",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-02-28",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Ba Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-01",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Ba Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-02",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Ba Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-03",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Ba Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-04",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Ba Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Ca-xi-mia",
+          "rank_code": "n*",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-05",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Ba Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-06",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Ba Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-07",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Tư Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(H)",
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-08",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Tư Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an Thiên Chúa, Tu sĩ",
+          "rank_code": "n*",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Tư Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Phan-xi-ca Rô-ma, nữ tu",
+          "rank_code": "n*",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Tư Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Tư Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Tư Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Tư Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Năm Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Năm Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-16",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Năm Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-17",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Năm Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Pát-tric, giám mục",
+          "rank_code": "n*",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-18",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Năm Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Sy-ri-lô, giám mục Giê-ru-sa-lem, tiến sĩ Hội Thánh",
+          "rank_code": "n*",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thánh Giu-se, Bạn trăm năm Đức Trinh nữ Maria",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-20",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Năm Mùa Chay",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-21",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật Lễ Lá",
+          "rank_code": "",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-22",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Hai Tuần Thánh",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-23",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Ba Tuần Thánh",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-24",
+      "season": "Mùa Chay",
+      "celebrations": [
+        {
+          "title": "Thứ Tư Tuần Thánh",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-25",
+      "season": "Tam nhật Thánh",
+      "celebrations": [
+        {
+          "title": "Thứ Năm Tuần Thánh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-26",
+      "season": "Tam nhật Thánh",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu Tuần Thánh",
+          "rank_code": "",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-27",
+      "season": "Tam nhật Thánh",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy Tuần Thánh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-28",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật Lễ Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-29",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần Bát Nhật Lễ Phục Sinh",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-30",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần Bát Nhật Lễ Phục Sinh",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-31",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần Bát Nhật Lễ Phục Sinh",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-01",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần Bát Nhật Lễ Phục Sinh",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-02",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần Bát Nhật Lễ Phục Sinh",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-03",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần Bát Nhật Lễ Phục Sinh",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-04",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mùa Phục Sinh (Kính Lòng Thương Xót Chúa)",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-05",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Lễ Truyền Tin",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-06",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Hai Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-07",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thánh Gio-an Bao-ti-xi-ta La San, linh mục",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-08",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Hai Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-09",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Hai Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-10",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Hai Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-11",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Ba Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-12",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Ba Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-13",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Ba Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Mác-ti-nô I, giáo hoàng, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-14",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Ba Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-15",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Ba Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-16",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Ba Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-17",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Ba Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-18",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Tư Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-19",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Tư Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-20",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Tư Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-21",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Tư Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh An-xen-mô, giám mục, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-22",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Tư Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-23",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Tư Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh A-đan-bét-tô, giám mục, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-gi-ô, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-24",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Tư Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Phi-đên Dich-ma-rinh-gan, linh mục, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-25",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Năm Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-26",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Năm Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-27",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Năm Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-28",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Năm Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Lu-i đơ Mông-pho, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Phê-rô Sa-nen, linh mục, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-29",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thánh Ca-ta-ri-na Si-ê-na, trinh nữ, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-04-30",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Năm Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Pi-ô V, giáo hoàng",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-01",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Năm Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Giu-se thợ",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-02",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Sáu Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-03",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thánh Phi-lip-phê và thánh Gia-cô-bê, tông đồ",
+          "rank_code": "K",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-04",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Sáu Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-05",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Sáu Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-06",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Lễ Thăng Thiên",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-07",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Sáu Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-08",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Sáu Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-09",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Bảy Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-10",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Bảy Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an thành Ávila, linh mục, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-11",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Bảy Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-12",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Bảy Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Nê-rê-ô và thánh A-ki-lê-ô, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        },
+        {
+          "title": "Thánh Păng-ra-xi-ô, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-13",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Bảy Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Đức Mẹ Fa-ti-ma",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-14",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thánh Mat-thi-a, tông đồ",
+          "rank_code": "K",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-15",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Bảy Mùa Phục Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-16",
+      "season": "Mùa Phục Sinh",
+      "celebrations": [
+        {
+          "title": "Lễ Chúa Thánh Thần Hiện Xuống",
+          "rank_code": "T",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-17",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Đức Ma-ri-a, Mẹ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-18",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an I, giáo hoàng, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-19",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-20",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Bê-na-đi-nô Xi-ê-na, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-21",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Christôphê de Magallanes, linh mục, và các bạn, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-22",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Ri-ta thành Ca-xi-a, Nữ tu",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-23",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Lễ Chúa Ba Ngôi",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-24",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-25",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Bê-đa khả kính, linh mục, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Ghê-gôri-ô VII, giáo hoàng",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Ma-ri-a Ma-đa-lê-na Pat-di, trinh nữ",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-26",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Phi-lip-phê Nê-ri, linh mục",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-27",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Au-tinh thành Can-tơ-bơ-ri, giám mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-28",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-29",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Phao-lô VI, giáo hoàng",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-30",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Lễ Mình Máu Thánh Chúa",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-05-31",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Đức Ma-ri-a thăm viếng bà Ê-li-sa-bét",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-01",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Giút-ti-nô, tử đạo",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-02",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Chín Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Mác-sê-li-nô và thánh Phê-rô, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-03",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Ca-rô-lô Loan-ga và các bạn, tử đạo",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-04",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Lễ Trái Tim Cực Thánh Chúa Giê-su",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-05",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Lễ Trái Tim Vô Nhiễm Đức Mẹ Ma-ri-a",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-06",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Mười Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-07",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Mười Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-08",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Mười Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-09",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Mười Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Ép-rem, phó tế, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-10",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Mười Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-11",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Ba-na-ba, tông đồ",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-12",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Mười Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-13",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Mười Một Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-14",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Mười Một Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-15",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Mười Một Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-16",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Mười Một Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-17",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Mười Một Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-18",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Mười Một Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-19",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Mười Một Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Rô-moan-đô, viện phụ",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-20",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Mười Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-21",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Lu-y Gon-da-ga, tu sĩ",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-22",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Mười Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an Phít-sơ, giám mục, và thánh Tô-ma Mo, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        },
+        {
+          "title": "Thánh Pao-li-nô, giám mục Nô-la",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-23",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Mười Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-24",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Sinh nhật thánh Gio-an Tẩy Giả",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-25",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Mười Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-26",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Mười Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-27",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Mười Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-28",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh I-rê-nê, giám mục, tử đạo, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-29",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Phê-rô và thánh Phao-lô, tông đồ",
+          "rank_code": "T",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-06-30",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Mười Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Các thánh tử đạo tiên khởi của giáo đoàn Rô-ma",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-01",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Mười Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-02",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Mười Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-03",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Tô-ma, tông đồ",
+          "rank_code": "K",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-04",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Mười Bốn Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-05",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Mười Bốn Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh An-tôn Ma-ri-a Da-ca-ri-a, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-06",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Mười Bốn Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Ma-ri-a Go-rét-ti, trinh nữ, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-07",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Mười Bốn Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-08",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Mười Bốn Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-09",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Mười Bốn Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Augustinô Triệu Vinh, linh mục và các bạn, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-10",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Mười Bốn Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-11",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Mười Lăm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-12",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Mười Lăm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-13",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Mười Lăm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Hen-ri-cô",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-14",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Mười Lăm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Ca-mi-lô Len-li, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-15",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Bô-na-ven-tu-ra, giám mục, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-16",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Mười Lăm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Đức Mẹ núi Cat-minh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-17",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Mười Lăm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-18",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Mười Sáu Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-19",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Mười Sáu Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-20",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Mười Sáu Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh A-pô-li-na-rê, giám mục, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-21",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Mười Sáu Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Lô-ren-xô Bơ-rin-đi-xi, linh mục, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-22",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Ma-ri-a Ma-đa-lê-na",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-23",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Mười Sáu Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Bi-ghit-ta, nữ tu",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-24",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Mười Sáu Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Sa-ben Mac-lup, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-25",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Mười Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-26",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Gio-a-kim và thánh An-na, song thân Đức Ma-ri-a",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-27",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Mười Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-28",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Mười Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-29",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh nữ Mác-ta, thánh nữ Ma-ri-a và thánh La-xa-rơ",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-30",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Mười Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Phê-rô Kim Ngôn, giám mục, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-07-31",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh I-nha-xi-ô Lôi-ô-la, linh mục",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-01",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Mười Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-02",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Mười Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Phê-rô Giu-li-a-nô Ê-ma, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Êu-xê-bi-ô Véc-se-li, giám mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-03",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Mười Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-04",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Gio-an Ma-ri-a Vi-a-nê, linh mục",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-05",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Mười Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Cung hiến thánh đường Đức Ma-ri-a",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-06",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Hiển Dung",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-07",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Mười Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Ga-ê-ta-nô, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Xit-tô II, giáo hoàng và các bạn, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-08",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Mười Chín Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-09",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Mười Chín Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Têrêxa Bê-nê-đíc-ta Thánh Giá, trinh nữ, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-10",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Lô-ren-xô, phó tế, tử đạo",
+          "rank_code": "K",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-11",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Cờ-la-ra, trinh nữ",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-12",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Mười Chín Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an-na Phan-xi-ca Săng-tan, nữ tu",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-13",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Mười Chín Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Pôn-xi-a-nô, giáo hoàng, và thánh Hip-pô-li-tô, linh mục, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-14",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Mác-xi-mi-li-a-nô Kôn-bê, linh mục, tử đạo",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-15",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Đức Ma-ri-a Lên Trời",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-16",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Hai Mươi Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Stê-pha-nô Hungary",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-17",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Hai Mươi Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-18",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Hai Mươi Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-19",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Hai Mươi Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an Ơ-đơ, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-20",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Bê-na-đô, viện phụ, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-21",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Piô X, giáo hoàng",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-22",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mươi-Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-23",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Hai Mươi-Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Rô-sa Li-ma, trinh nữ",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-24",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Ba-tô-lô-mê-ô, tông đồ",
+          "rank_code": "K",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-25",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Hai Mươi-Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Giu-se Ca-la-xan, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Lu-y",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-26",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Hai Mươi-Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-27",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh nữ Mô-ni-ca",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-28",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Âu-tinh, giám mục, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-29",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mươi-Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-30",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Hai Mươi-Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-08-31",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Hai Mươi-Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-01",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Hai Mươi-Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-02",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Hai Mươi-Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Ngày Quốc Khánh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-03",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Grê-gô-ri-ô Cả, giáo hoàng, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-04",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Hai Mươi-Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-05",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mươi-Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-06",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Hai Mươi-Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-07",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Hai Mươi-Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-08",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Sinh nhật Đức trinh nữ Maria",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-09",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Hai Mươi-Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Phê-rô Cơ-la-ve, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-10",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Hai Mươi-Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-11",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Hai Mươi-Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-12",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mươi-Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-13",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Gio-an Kim Khẩu, giám mục, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-14",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Suy tôn Thánh giá",
+          "rank_code": "K",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-15",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Đức Mẹ sầu bi",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-16",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Co-nê-li-ô, giáo hoàng và thánh Sip-ri-a-nô, giám mục, tử đạo",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-17",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Hai Mươi-Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Rô-be-tô Be-la-mi-nô, giám mục, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh nữ Hildegard thành Bingen, trinh nữ, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-18",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Hai Mươi-Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-19",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mươi-Năm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-20",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh An-rê Kim Tê-gon, Phao-lô Chứng Ha-san và các bạn, tử đạo",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-21",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Mat-thêu, tông đồ, tác giả sách Tin Mừng",
+          "rank_code": "K",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-22",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Hai Mươi-Năm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-23",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Pi-ô thành Pi-e-tren-ci-na, linh mục",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-24",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Hai Mươi-Năm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-25",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Hai Mươi-Năm Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-26",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mươi-Sáu Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-27",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Vinh-sơn Phao-lô, linh mục",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-28",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Hai Mươi-Sáu Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Lô-ren-xô Ru-y và các bạn, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        },
+        {
+          "title": "Thánh Ven-xét-lao, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-29",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Các Tổng lãnh thiên thần Mi-ca-en, Gáp-ri-en và Ra-pha-en",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-09-30",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Giê-rô-ni-mô, linh mục, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-01",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Tê-rê-xa Hài Đồng Giê-su, trinh nữ, tiến sĩ Hội Thánh",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-02",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Các thiên thần hộ thủ",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-03",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Đức Mẹ Mân Côi",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-04",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Phan-xi-cô thành Át-xi-di",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-05",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Hai Mươi-Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Faustina Kowalska, trinh nữ",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-06",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Hai Mươi-Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Bơ-ru-nô, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-07",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Hai Mươi-Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-08",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Hai Mươi-Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-09",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Hai Mươi-Bảy Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an Lê-ô-nác-đi, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Gioan Henricô Newman, linh mục, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Đi-ô-ni-xi-ô, giám mục và các bạn, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-10",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mươi-Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-11",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Hai Mươi-Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an XXIII, giáo hoàng",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-12",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Hai Mươi-Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-13",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Hai Mươi-Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-14",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Hai Mươi-Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Ca-lít-tô I, giáo hoàng, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-15",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Tê-rê-xa Giê-su, trinh nữ, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-16",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Hai Mươi-Tám Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Hét-vích, nữ tu",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Ma-ga-ri-ta Ma-ri-a A-la-cốc, trinh nữ",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-17",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mươi-Chín Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-18",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Lu-ca, tác giả sách Tin Mừng",
+          "rank_code": "K",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-19",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Hai Mươi-Chín Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an Bơ-rê-bớp, và thánh I-xa-ác Gio-gơ, linh mục và các bạn, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        },
+        {
+          "title": "Thánh Phao-lô Thánh Giá, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-20",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Hai Mươi-Chín Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-21",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Hai Mươi-Chín Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-22",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Hai Mươi-Chín Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an Phao-lô II, giáo hoàng",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-23",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Hai Mươi-Chín Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an thành Ca-pét-ra-nô, linh mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-24",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Ba Mươi Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-25",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Ba Mươi Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-26",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Ba Mươi Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-27",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Ba Mươi Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-28",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Si-mon và thánh Giu-đa, tông đồ",
+          "rank_code": "K",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-29",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Ba Mươi Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-30",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Ba Mươi Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-10-31",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Ba Mươi-Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-01",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Các Thánh Nam Nữ",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-02",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Cầu Cho Các Tín Hữu Đã Qua Đời",
+          "rank_code": "",
+          "colors": [
+            "(Tm)",
+            "(Tr)",
+            "(Đen)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-03",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Ba Mươi-Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Mác-ti-nô Po-rét, tu sĩ",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-04",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Ca-rô-lô Bô-rô-mê-ô, giám mục",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-05",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Ba Mươi-Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-06",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Ba Mươi-Nhất Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-07",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Ba Mươi-Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-08",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai i trong tuần thứ Ba Mươi-Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-09",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Cung hiến thánh đường La-tê-ra-nô",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-10",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Lê-ô Cả, giáo hoàng, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-11",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Mác-ti-nô thành Tua, giám mục",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-12",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Giô-sa-phát, giám mục, tử đạo",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-13",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy i trong tuần thứ Ba Mươi-Hai Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-14",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh An-rê Trần An Dũng Lạc và các bạn, tử đạo",
+          "rank_code": "T",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-15",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Ba Mươi-Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh An-béc-tô Cả, giám mục, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-16",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Ba Mươi-Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Ghê-tơ-rút, trinh nữ",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh nữ Ma-ga-ri-ta Tô-cách-lan",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-17",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh nữ Ê-li-sa-bet nước Hung-ga-ri",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-18",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Ba Mươi-Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Cung hiến thánh đường thánh Phê-rô và thánh đường thánh Phao-lô",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-19",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Ba Mươi-Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-20",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Ba Mươi-Ba Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-21",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Lễ Chúa Kitô Vua",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-22",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thánh Xê-xi-li-a, trinh nữ, tử đạo",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-23",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Ba trong tuần thứ Ba Mươi-Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Cô-lum-ban, viện phụ",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Cơ-lê-men-tê I, giáo hoàng, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-24",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Ba Mươi-Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-25",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Ba Mươi-Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Thánh Ca-ta-ri-na A-lê-xan-ri-a, trinh nữ, tử đạo",
+          "rank_code": "n",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-26",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Ba Mươi-Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-27",
+      "season": "Mùa Quanh Năm",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Ba Mươi-Tư Mùa Quanh Năm",
+          "rank_code": "",
+          "colors": [
+            "(X)"
+          ]
+        },
+        {
+          "title": "Lễ Đức Mẹ ngày thứ bảy",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-28",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Nhất Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-29",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Nhất Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-11-30",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thánh An-rê, tông đồ",
+          "rank_code": "K",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-01",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Nhất Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-02",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Nhất Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-03",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thánh Phan-xi-cô Xa-vi-e, linh mục",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-04",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Nhất Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Gioan Đa-mát, linh mục, tiến sĩ Hội Thánh",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-05",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Hai Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-06",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thứ Hai trong tuần thứ Hai Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Ni-cô-la, giám mục",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-07",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thánh Am-rô-xi-ô, giám mục, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-08",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Đức Maria vô nhiễm nguyên tội",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-09",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Hai Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an Đi-ê-gô",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-10",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thứ Sáu trong tuần thứ Hai Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Đức trinh nữ Ma-ri-a Lô-rê-tô",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-11",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thứ Bảy trong tuần thứ Hai Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Đa-ma-xô I, giáo hoàng",
+          "rank_code": "n",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-12",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Ba Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(H)",
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-13",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thánh Lu-xi-a, trinh nữ, tử đạo",
+          "rank_code": "N",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-14",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thánh Gio-an Thánh Giá, linh mục, tiến sĩ Hội Thánh",
+          "rank_code": "N",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-15",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thứ Tư trong tuần thứ Ba Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-16",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Thứ Năm trong tuần thứ Ba Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-17",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "17 tháng 12 Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-18",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "18 tháng 12 Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-19",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "Chúa Nhật thứ Tư Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-20",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "20 tháng 12 Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-21",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "21 tháng 12 Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Phe-rô Ca-na-xi-ô, linh mục, tiến sĩ Hội Thánh",
+          "rank_code": "n*",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-22",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "22 tháng 12 Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-23",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "23 tháng 12 Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        },
+        {
+          "title": "Thánh Gio-an thành Kê-ty, linh mục",
+          "rank_code": "n*",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-24",
+      "season": "Mùa Vọng",
+      "celebrations": [
+        {
+          "title": "24 tháng 12 Mùa Vọng",
+          "rank_code": "",
+          "colors": [
+            "(Tm)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-25",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Chúa Giáng Sinh",
+          "rank_code": "T",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-26",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Thánh Gia Thất: Chúa Giê-su, Đức Maria và thánh Giu-se",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-27",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Thánh Gio-an, tông đồ, tác giả sách Tin Mừng",
+          "rank_code": "K",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-28",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Các Thánh Anh Hài, tử đạo",
+          "rank_code": "K",
+          "colors": [
+            "(Đ)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-29",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Ngày thứ năm trong tuần Bát Nhật Lễ Giáng Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Tô-ma Béc-két, giám mục, tử đạo",
+          "rank_code": "n*",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-30",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Ngày thứ sáu trong tuần Bát Nhật Lễ Giáng Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-12-31",
+      "season": "Mùa Giáng Sinh",
+      "celebrations": [
+        {
+          "title": "Ngày thứ bẩy trong tuần Bát Nhật Lễ Giáng Sinh",
+          "rank_code": "",
+          "colors": [
+            "(Tr)"
+          ]
+        },
+        {
+          "title": "Thánh Xin-vet-tê I, giáo hoàng",
+          "rank_code": "n*",
+          "colors": [
+            "(Tr)"
+          ]
+        }
+      ]
+    }
+  ]
+}

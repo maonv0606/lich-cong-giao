@@ -6,9 +6,13 @@ Hệ thống Web App giúp người dùng **vào trang Web trên điện thoại
 
 Feed `/calendar.ics` hiện chỉ có **25 sự kiện năm 2027**: **24 ngày được đánh dấu T (Lễ trọng)** trong [lịch Việt Nam của GCatholic](https://gcatholic.org/calendar/2027/VN-D-vi), cộng **Chúa Nhật Phục Sinh 28/03/2027**. Sáu ngày Bát Nhật Phục Sinh từ 29/03 đến 03/04 nằm trong 24 ngày có ký hiệu T. Toàn bộ sự kiện năm 2026 đã được bỏ khỏi dữ liệu.
 
-Theo đúng bản lịch nguồn, Truyền Tin ở **05/04**, Thăng Thiên ở **06/05** (thứ Năm), Đức Mẹ Mân Côi ở **03/10**, và các Thánh Tử Đạo Việt Nam ở **14/11**. Chưa bổ sung bài đọc hoặc màu áo cho dữ liệu mới này.
+Theo đúng bản lịch nguồn, Truyền Tin ở **05/04**, Thăng Thiên ở **06/05** (thứ Năm), Đức Mẹ Mân Côi ở **03/10**, và các Thánh Tử Đạo Việt Nam ở **14/11**.
 
 Dữ liệu đầu vào nằm trong `raw_calendar_data.txt`. Chạy `python3 generate_calendar.py` để tạo `catholic_calendar.ics`; máy chủ cũng tạo lại file khi khởi động. Đường dẫn đăng ký `/calendar.ics` giữ nguyên khi thay năm hoặc cập nhật dữ liệu. Mỗi sự kiện có hai nhắc lễ: **20:00 hôm trước** và **07:00 ngày lễ**, theo múi giờ thiết bị.
+
+**Lịch xem trên web được lưu riêng** trong `web_calendar_2027.json`: đủ **365 ngày**, gồm **499 mục cử hành**, với Lễ Trọng, Lễ Kính, Lễ Nhớ, các lễ nhớ tùy ý, Chúa Nhật và ngày thường theo GCatholic. Mỗi ngày hiển thị các cử hành liên quan, bậc lễ, mùa phụng vụ, màu áo và liên kết đến ngày tương ứng trên lịch nguồn. Trang nguồn này không cung cấp bài đọc nên chưa bổ sung bài đọc cho năm 2027.
+
+Chạy `python3 web_calendar.py` để tải lại dữ liệu GCatholic, sau đó khởi động lại ứng dụng. Lệnh này chỉ cập nhật JSON cho web, **không sửa dữ liệu hoặc file `.ics`**. Dữ liệu được lưu trong dự án nên web không phụ thuộc vào việc tải GCatholic mỗi khi người dùng truy cập.
 
 ---
 
@@ -61,10 +65,11 @@ Máy chủ sẽ chạy tại: **`http://localhost:8080`** (hoặc địa chỉ I
 2. **Xem trước danh sách ngày lễ (Preview)**:
    - Hiển thị danh sách các ngày lễ theo thẻ trực quan.
    - Phân loại rõ màu sắc: Đỏ (Lễ Trọng / Lễ Buộc), Xanh dương (Lễ Kính), Xanh lá (Lễ Nhớ).
-   - Bộ lọc theo từng tháng (Tất cả, T10, T11, T12).
+   - Bộ lọc đủ 12 tháng, kết hợp với Lễ Trọng, Lễ Kính, Lễ Nhớ hoặc Chúa Nhật; tìm được cả các lễ phụ trong cùng ngày.
    - Hiển thị bài đọc và màu áo phụng vụ nếu dữ liệu đầu vào có cung cấp.
 3. **Cập nhật danh sách ngày lễ**:
-   - Sửa `raw_calendar_data.txt`, mỗi sự kiện gồm ngày `d/m/yyyy`, thứ, tên lễ và dòng `Lễ trọng`.
+   - Lịch xem trên web: chạy `python3 web_calendar.py` để cập nhật `web_calendar_2027.json`.
+   - Lịch đăng ký trên điện thoại: sửa riêng `raw_calendar_data.txt`, mỗi sự kiện gồm ngày `d/m/yyyy`, thứ, tên lễ và dòng `Lễ trọng`.
    - Triển khai dữ liệu mới và khởi động lại ứng dụng để tạo lại file lịch.
    - Người dùng đã đăng ký cùng link sẽ nhận dữ liệu mới khi ứng dụng Lịch đồng bộ lại.
 

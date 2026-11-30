@@ -10,6 +10,7 @@ import json
 import urllib.parse
 from aiohttp import web
 from generate_calendar import parse_catholic_data, parse_event_details, generate_ics
+from web_calendar import WEB_DATA_FILE, load_web_events
 
 PORT = 8080
 DATA_FILE = "raw_calendar_data.txt"
@@ -31,6 +32,8 @@ def reload_events():
     return []
 
 current_events = reload_events()
+# Web hiển thị lịch đầy đủ; danh sách tạo ICS ở trên vẫn dùng dữ liệu riêng.
+current_web_events = load_web_events(WEB_DATA_FILE, current_events)
 
 INDEX_HTML = r"""<!DOCTYPE html>
 <html lang="vi">
@@ -372,6 +375,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
       font-size: 22px;
       font-weight: 800;
       letter-spacing: -0.3px;
+      flex-shrink: 0;
     }
 
     .filter-group {
@@ -382,6 +386,8 @@ INDEX_HTML = r"""<!DOCTYPE html>
       padding: 3px;
       gap: 2px;
       overflow-x: auto;
+      flex-wrap: wrap;
+      max-width: 100%;
     }
     .filter-btn {
       background: transparent;
@@ -399,6 +405,46 @@ INDEX_HTML = r"""<!DOCTYPE html>
       background: var(--crimson);
       color: #FFFFFF;
     }
+    .calendar-filters {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .month-filter {
+      font: inherit;
+      font-size: 13px;
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      color: var(--text);
+      background: var(--surface);
+      max-width: 100%;
+    }
+    .filter-btn:focus-visible, .month-filter:focus-visible {
+      outline: 2px solid var(--crimson);
+      outline-offset: 3px;
+    }
+    .calendar-note, .results-count, .day-meta {
+      color: var(--text-muted);
+      font-size: 12.5px;
+      line-height: 1.6;
+    }
+    .calendar-note { margin-top: 12px; }
+    .calendar-note a, .day-meta a { color: var(--crimson); }
+    .results-count { margin-top: 10px; }
+    .day-meta { margin-top: 8px; }
+    .other-celebrations {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .other-celebrations ul { padding-left: 18px; margin-top: 4px; }
+    .other-celebrations li + li { margin-top: 6px; }
+    .celebration-rank { font-weight: 600; }
 
     .search-box {
       position: relative;
@@ -551,6 +597,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
     .color-xx { background: #1B8A44; }
     .color-tm { background: #7A35A8; }
     .color-hh { background: #E87299; }
+    .color-black { background: #25221D; }
 
     .entry-title {
       font-family: var(--font-heading);
@@ -647,7 +694,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
         <div class="kicker">Đồng Bộ Lịch Điện Thoại</div>
         <h1 class="hero-title">Lịch Phụng Vụ & Lời Chúa</h1>
         <p class="hero-desc">
-          Đồng bộ các ngày Lễ Trọng và Lễ Buộc vào ứng dụng Lịch iPhone & Android kèm chuông nhắc lễ. Tra cứu đầy đủ các ngày lễ phụng vụ và Bài đọc Lời Chúa trực tiếp trên web.
+          Đồng bộ các ngày Lễ Trọng vào ứng dụng Lịch iPhone & Android kèm nhắc lễ. Tra cứu đầy đủ lịch phụng vụ năm 2027, các Lễ Kính, Lễ Nhớ, Chúa Nhật và ngày thường trực tiếp trên web.
         </p>
 
         <!-- NATIVE 1-CLICK ACTION BUTTONS -->
@@ -705,8 +752,8 @@ INDEX_HTML = r"""<!DOCTYPE html>
           <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
         </svg>
         <div>
-          <div class="feature-chip-title">Lời Chúa Trong Thánh Lễ</div>
-          <div class="feature-chip-sub">Trích dẫn Cựu Ước, Đáp Ca, Tin Mừng</div>
+          <div class="feature-chip-title">Tra Cứu Lịch Phụng Vụ</div>
+          <div class="feature-chip-sub">Bậc lễ, mùa phụng vụ và màu áo</div>
         </div>
       </div>
 
@@ -726,22 +773,36 @@ INDEX_HTML = r"""<!DOCTYPE html>
     <div class="directory-toolbar">
       <h2 class="directory-heading">Niên Lịch Phụng Vụ</h2>
       
-      <div class="filter-group">
-        <button class="filter-btn active" onclick="applyFilter('all')">Tất cả</button>
-        <button class="filter-btn" onclick="applyFilter('solemnity')">Lễ Trọng & Buộc</button>
-        <button class="filter-btn" onclick="applyFilter('10')">Tháng 10</button>
-        <button class="filter-btn" onclick="applyFilter('11')">Tháng 11</button>
-        <button class="filter-btn" onclick="applyFilter('12')">Tháng 12</button>
+      <div class="calendar-filters">
+        <div class="filter-group" role="group" aria-label="Lọc theo bậc lễ">
+          <button type="button" class="filter-btn active" aria-pressed="true" onclick="applyFilter('all', this)">Tất cả</button>
+          <button type="button" class="filter-btn" aria-pressed="false" onclick="applyFilter('solemnity', this)">Lễ Trọng</button>
+          <button type="button" class="filter-btn" aria-pressed="false" onclick="applyFilter('feast', this)">Lễ Kính</button>
+          <button type="button" class="filter-btn" aria-pressed="false" onclick="applyFilter('memorial', this)">Lễ Nhớ</button>
+          <button type="button" class="filter-btn" aria-pressed="false" onclick="applyFilter('sunday', this)">Chúa Nhật</button>
+        </div>
+        <select id="monthFilter" class="month-filter" aria-label="Lọc theo tháng" onchange="render()">
+          <option value="all">Tất cả các tháng</option>
+          <option value="1">Tháng 1</option><option value="2">Tháng 2</option>
+          <option value="3">Tháng 3</option><option value="4">Tháng 4</option>
+          <option value="5">Tháng 5</option><option value="6">Tháng 6</option>
+          <option value="7">Tháng 7</option><option value="8">Tháng 8</option>
+          <option value="9">Tháng 9</option><option value="10">Tháng 10</option>
+          <option value="11">Tháng 11</option><option value="12">Tháng 12</option>
+        </select>
       </div>
     </div>
+
+    <p class="calendar-note">Lịch đầy đủ năm 2027 theo <a href="https://gcatholic.org/calendar/2027/VN-D-vi" target="_blank" rel="noopener noreferrer">GCatholic</a>. Lịch đăng ký trên điện thoại chỉ gồm 25 ngày lễ đã chọn. Ký hiệu * giữ theo lịch nguồn.</p>
 
     <div class="search-box">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
         <circle cx="11" cy="11" r="8"></circle>
         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
       </svg>
-      <input type="text" id="searchInput" placeholder="Tìm kiếm ngày lễ, tên Thánh, bài đọc Lời Chúa..." oninput="handleSearch()">
+      <input type="search" id="searchInput" aria-label="Tìm ngày lễ, tên Thánh hoặc mùa phụng vụ" placeholder="Tìm ngày lễ, tên Thánh, mùa phụng vụ..." oninput="handleSearch()">
     </div>
+    <p id="resultsCount" class="results-count" role="status" aria-live="polite"></p>
 
     <div id="eventsList" class="events-stream">
       <!-- Injected via JavaScript -->
@@ -789,6 +850,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
     async function fetchEvents() {
       try {
         const res = await fetch('/api/events');
+        if (!res.ok) throw new Error('Không thể tải lịch');
         rawEvents = await res.json();
         render();
       } catch (err) {
@@ -796,15 +858,24 @@ INDEX_HTML = r"""<!DOCTYPE html>
       }
     }
 
-    function applyFilter(f) {
+    function applyFilter(f, button) {
       currentFilter = f;
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      event.target.classList.add('active');
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        const selected = b === button;
+        b.classList.toggle('active', selected);
+        b.setAttribute('aria-pressed', String(selected));
+      });
       render();
     }
 
     function handleSearch() {
       render();
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? '').replace(/[&<>"']/g, ch => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[ch]));
     }
 
     function getVestmentIndicator(colors) {
@@ -814,7 +885,8 @@ INDEX_HTML = r"""<!DOCTYPE html>
         '(Đ)': { class: 'color-dd', label: 'Áo Đỏ' },
         '(X)': { class: 'color-xx', label: 'Áo Xanh' },
         '(Tm)': { class: 'color-tm', label: 'Áo Tím' },
-        '(H)': { class: 'color-hh', label: 'Áo Hồng' }
+        '(H)': { class: 'color-hh', label: 'Áo Hồng' },
+        '(Đen)': { class: 'color-black', label: 'Áo Đen' }
       };
       return colors.map(c => {
         const item = map[c];
@@ -826,17 +898,19 @@ INDEX_HTML = r"""<!DOCTYPE html>
     function render() {
       const container = document.getElementById("eventsList");
       const search = document.getElementById("searchInput").value.toLowerCase().trim();
+      const month = document.getElementById('monthFilter').value;
 
       let filtered = rawEvents.filter(ev => {
-        // Filter by category or month
+        // Lọc tháng và bậc lễ độc lập, kể cả các lễ phụ trong cùng ngày.
         const parts = ev.date_str.split('/');
-        const month = parts[1];
+        if (month !== 'all' && Number(parts[1]) !== Number(month)) return false;
+        const celebrations = ev.celebrations || [];
 
         if (currentFilter === 'solemnity') {
           if (!ev.is_solemnity) return false;
-        } else if (currentFilter !== 'all') {
-          if (month !== currentFilter && month !== '0' + currentFilter) return false;
-        }
+        } else if (currentFilter === 'feast' && !celebrations.some(c => c.rank_code === 'K')) return false;
+        else if (currentFilter === 'memorial' && !celebrations.some(c => ['N', 'n', 'n*'].includes(c.rank_code))) return false;
+        else if (currentFilter === 'sunday' && !ev.is_sunday) return false;
 
         // Search text
         if (search) {
@@ -847,6 +921,8 @@ INDEX_HTML = r"""<!DOCTYPE html>
 
         return true;
       });
+
+      document.getElementById('resultsCount').textContent = `Hiển thị ${filtered.length} / ${rawEvents.length} ngày phụng vụ`;
 
       if (filtered.length === 0) {
         container.innerHTML = "<div style='text-align: center; color: var(--text-subtle); padding: 40px;'>Không có ngày lễ nào phù hợp với bộ lọc.</div>";
@@ -868,7 +944,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
         } else if (ev.is_feast) {
           cardClass += " feast";
           tagHtml = `<span class="tag tag-feast">LỄ KÍNH</span>`;
-        } else if (ev.rank === 'Lễ nhớ' || ev.summary.includes('[Lễ nhớ]')) {
+        } else if ((ev.rank || '').startsWith('Lễ nhớ') || ev.summary.includes('[Lễ nhớ]')) {
           cardClass += " memorial";
           tagHtml = `<span class="tag tag-memorial">LỄ NHỚ</span>`;
         } else if (ev.summary.includes('CHÚA NHẬT') || ev.is_sunday) {
@@ -878,11 +954,11 @@ INDEX_HTML = r"""<!DOCTYPE html>
         const vestmentHtml = getVestmentIndicator(ev.colors);
 
         // Clean title
-        let cleanTitle = ev.clean_title || ev.summary
+        let cleanTitle = escapeHtml(ev.clean_title || ev.summary
           .replace(/\[LỄ TRỌNG.*?\]/gi, '')
           .replace(/\[Lễ kính\]/gi, '')
           .replace(/\[Lễ nhớ\]/gi, '')
-          .trim();
+          .trim());
 
         // Render readings if present
         let readingsHtml = "";
@@ -897,7 +973,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
                 <span>Bài Đọc Lời Chúa Trong Thánh Lễ</span>
               </div>
               <div class="readings-list">
-                ${ev.readings.map(r => `<span class="reading-pill">${r}</span>`).join('')}
+                ${ev.readings.map(r => `<span class="reading-pill">${escapeHtml(r)}</span>`).join('')}
               </div>
             </div>
           `;
@@ -906,15 +982,24 @@ INDEX_HTML = r"""<!DOCTYPE html>
         // Render notes if present
         let notesHtml = "";
         if (ev.notes && ev.notes.length > 0) {
-          notesHtml = `<div class="notes-text">${ev.notes.join(' • ')}</div>`;
+          notesHtml = `<div class="notes-text">${ev.notes.map(escapeHtml).join(' • ')}</div>`;
         }
+
+        const others = (ev.celebrations || []).slice(1);
+        const othersHtml = others.length ? `<div class="other-celebrations">
+          <strong>Các cử hành khác trong ngày</strong>
+          <ul>${others.map(c => `<li><span class="celebration-rank">${escapeHtml(c.rank || 'Ngày phụng vụ')}:</span> ${escapeHtml(c.title)} ${getVestmentIndicator(c.colors)}</li>`).join('')}</ul>
+        </div>` : '';
+        const sourceLink = (ev.source_url || '').startsWith('https://gcatholic.org/calendar/')
+          ? ` · <a href="${escapeHtml(ev.source_url)}" target="_blank" rel="noopener noreferrer">Xem lịch nguồn</a>` : '';
+        const metaHtml = ev.season ? `<div class="day-meta">${escapeHtml(ev.season)}${sourceLink}</div>` : '';
 
         return `
           <div class="${cardClass}">
             <div class="date-col">
               <span class="date-month">TH ${monthNum}</span>
               <span class="date-num">${dayNum}</span>
-              <span class="date-dow">${ev.day_of_week}</span>
+              <span class="date-dow">${escapeHtml(ev.day_of_week)}</span>
             </div>
             <div class="content-col">
               <div class="tags-row">
@@ -924,6 +1009,8 @@ INDEX_HTML = r"""<!DOCTYPE html>
               <div class="entry-title">${cleanTitle}</div>
               ${notesHtml}
               ${readingsHtml}
+              ${othersHtml}
+              ${metaHtml}
             </div>
           </div>
         `;
@@ -966,7 +1053,7 @@ async def handle_ics(request):
 async def handle_api_events(request):
     global current_events
     serialized = []
-    for ev in current_events:
+    for ev in current_web_events:
         serialized.append({
             "date_str": ev["date_str"],
             "day_of_week": ev["day_of_week"],
@@ -979,7 +1066,11 @@ async def handle_api_events(request):
             "notes": ev.get("notes", []),
             "is_solemnity": ev.get("is_solemnity", False),
             "is_feast": ev.get("is_feast", False),
-            "is_sunday": ev.get("is_sunday", False)
+            "is_sunday": ev.get("is_sunday", False),
+            "season": ev.get("season", ""),
+            "celebrations": ev.get("celebrations", []),
+            "source_url": ev.get("source_url", ""),
+            "in_subscription": ev.get("in_subscription", False)
         })
     return web.json_response(serialized)
 

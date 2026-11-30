@@ -9,6 +9,7 @@ from aiohttp.test_utils import TestClient, TestServer
 
 import app
 import generate_calendar as calendar
+from web_calendar import GCatholicParser, import_calendar
 
 
 class CalendarFeedTests(unittest.TestCase):
@@ -81,7 +82,7 @@ class CalendarHTTPTests(unittest.IsolatedAsyncioTestCase):
                     self.assertTrue(all(len(line) <= 75 for line in body.split(b"\r\n")))
                     self.assertEqual(body.count(b"BEGIN:VALARM"), 2 * len(events))
 
-    async def test_2027_feed_and_preview_have_the_same_25_events(self):
+    async def test_2027_feed_stays_limited_while_web_displays_full_year(self):
         expected_dates = {
             '20270101', '20270103', '20270319', '20270328', '20270329',
             '20270330', '20270331', '20270401', '20270402', '20270403',
@@ -103,13 +104,64 @@ class CalendarHTTPTests(unittest.IsolatedAsyncioTestCase):
             events = await events_response.json()
             preview_dates = [datetime.strptime(ev['date_str'], '%d/%m/%Y').strftime('%Y%m%d')
                              for ev in events]
-            self.assertEqual(len(preview_dates), 25)
-            self.assertEqual(set(preview_dates), expected_dates)
+            self.assertEqual(len(preview_dates), 365)
+            self.assertEqual(len(set(preview_dates)), 365)
+            self.assertTrue(set(preview_dates).issuperset(expected_dates))
+            self.assertTrue(all(value.startswith('2027') for value in preview_dates))
+            subscription_dates = {
+                datetime.strptime(ev['date_str'], '%d/%m/%Y').strftime('%Y%m%d')
+                for ev in events if ev['in_subscription']
+            }
+            self.assertEqual(subscription_dates, expected_dates)
             titles = {ev['date_str']: ev['clean_title'] for ev in events}
             self.assertEqual(titles['28/3/2027'], 'Chúa Nhật Lễ Phục Sinh')
             self.assertEqual(titles['5/4/2027'], 'Lễ Truyền Tin')
             self.assertEqual(titles['6/5/2027'], 'Lễ Thăng Thiên')
             self.assertIn('Dũng Lạc', titles['14/11/2027'])
+            days = {ev['date_str']: ev for ev in events}
+            self.assertEqual(days['4/1/2027']['clean_title'], 'Thứ Hai sau Lễ Hiển Linh')
+            self.assertFalse(days['4/1/2027']['in_subscription'])
+            self.assertTrue(days['2/2/2027']['is_feast'])
+            self.assertEqual(days['21/1/2027']['rank'], 'Lễ nhớ')
+            self.assertEqual(len(days['20/1/2027']['celebrations']), 3)
+            self.assertEqual(days['10/2/2027']['season'], 'Mùa Chay')
+            self.assertEqual(days['10/2/2027']['colors'], ['(Tm)'])
+
+    async def test_web_changes_cannot_add_subscription_events(self):
+        async with TestClient(TestServer(app.make_app())) as client:
+            before = await (await client.get('/calendar.ics')).read()
+            with patch.object(app, 'current_web_events', []):
+                self.assertEqual(await (await client.get('/api/events')).json(), [])
+                after = await (await client.get('/calendar.ics')).read()
+            self.assertEqual(before, after)
+
+
+class WebCalendarImportTests(unittest.TestCase):
+    def test_shared_date_rows_preserve_optional_memorials_and_their_colors(self):
+        parser = GCatholicParser(2027)
+        parser.feed('''<table>
+          <tr><td><div class="season">Mùa Quanh Năm</div></td></tr>
+          <tr id="0120"><td rowspan="3">20</td><td rowspan="3">Thứ Tư</td></tr>
+          <tr><td></td><td><p class="indent"><span class="feastg"></span>Ngày thường</p></td></tr>
+          <tr><td><a title="Lễ nhớ tùy ý">n</a></td>
+              <td><p class="indent"><span class="feastr"></span>Thánh <a>Pha-bi-a-nô</a>, tử đạo</p></td></tr>
+          <tr><td><div class="season">Mùa Chay</div></td></tr>
+          <tr id="0210"><td>10</td><td>Thứ Tư</td><td></td>
+              <td><p class="indent"><span class="feastv"></span>Thứ Tư Lễ Tro</p></td></tr>
+        </table>''')
+        self.assertEqual(len(parser.days), 2)
+        first, second = parser.days
+        self.assertEqual(first['season'], 'Mùa Quanh Năm')
+        self.assertEqual(first['celebrations'], [
+            {'title': 'Ngày thường', 'rank_code': '', 'colors': ['(X)']},
+            {'title': 'Thánh Pha-bi-a-nô, tử đạo', 'rank_code': 'n', 'colors': ['(Đ)']},
+        ])
+        self.assertEqual(second['season'], 'Mùa Chay')
+        self.assertEqual(second['date'], '2027-02-10')
+
+    def test_incomplete_source_is_rejected_before_replacing_web_data(self):
+        with self.assertRaisesRegex(ValueError, 'every date'):
+            import_calendar('<table><tr id="0101"><td>1</td></tr></table>')
 
 
 if __name__ == "__main__":
