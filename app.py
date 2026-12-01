@@ -435,7 +435,6 @@ INDEX_HTML = r"""<!DOCTYPE html>
       line-height: 1.6;
     }
     .calendar-note { margin-top: 12px; }
-    .calendar-note a, .day-meta a { color: var(--crimson); }
     .results-count { margin-top: 10px; }
     .day-meta { margin-top: 8px; }
     .other-celebrations {
@@ -697,7 +696,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
         <div class="kicker">Đồng Bộ Lịch Điện Thoại</div>
         <h1 class="hero-title">Lịch Phụng Vụ & Lời Chúa</h1>
         <p class="hero-desc">
-          Đồng bộ các ngày Lễ Trọng vào ứng dụng Lịch iPhone & Android kèm nhắc lễ. Tra cứu đầy đủ lịch phụng vụ năm 2027, các Lễ Kính, Lễ Nhớ, Chúa Nhật và ngày thường trực tiếp trên web.
+          Đồng bộ các ngày Lễ Trọng vào ứng dụng Lịch iPhone & Android kèm nhắc lễ. Tra cứu các ngày Lễ Trọng, Lễ Kính, Lễ Nhớ và Chúa Nhật năm 2027 trực tiếp trên web.
         </p>
 
         <!-- NATIVE 1-CLICK ACTION BUTTONS -->
@@ -796,7 +795,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
       </div>
     </div>
 
-    <p class="calendar-note">Lịch đầy đủ năm 2027 theo <a href="https://gcatholic.org/calendar/2027/VN-D-vi" target="_blank" rel="noopener noreferrer">GCatholic</a>. Lịch đăng ký trên điện thoại chỉ gồm 25 ngày lễ đã chọn. Ký hiệu * giữ theo lịch nguồn.</p>
+    <p class="calendar-note">Lịch đăng ký trên điện thoại chỉ gồm 25 ngày lễ đã chọn.</p>
 
     <div class="search-box">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -849,12 +848,29 @@ INDEX_HTML = r"""<!DOCTYPE html>
 
     let rawEvents = [];
     let currentFilter = 'all';
+    document.getElementById('monthFilter').value = String(new Date().getMonth() + 1);
+
+    function eventForDisplay(ev) {
+      const celebrations = (ev.celebrations || []).filter(c => !c.is_ordinary);
+      if (!celebrations.length) return null;
+      const primary = celebrations[0];
+      return {
+        ...ev,
+        summary: primary.title,
+        clean_title: primary.title,
+        colors: primary.colors,
+        rank: ev.is_solemnity ? ev.rank : primary.rank || null,
+        is_feast: primary.rank_code === 'K',
+        celebrations,
+        description: [ev.season, ...celebrations.map(c => `${c.rank}: ${c.title}`)].join(' ')
+      };
+    }
 
     async function fetchEvents() {
       try {
         const res = await fetch('/api/events');
         if (!res.ok) throw new Error('Không thể tải lịch');
-        rawEvents = await res.json();
+        rawEvents = (await res.json()).map(eventForDisplay).filter(Boolean);
         render();
       } catch (err) {
         document.getElementById("eventsList").innerHTML = "<p style='text-align:center; padding: 30px;'>Không thể kết nối máy chủ.</p>";
@@ -925,7 +941,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
         return true;
       });
 
-      document.getElementById('resultsCount').textContent = `Hiển thị ${filtered.length} / ${rawEvents.length} ngày phụng vụ`;
+      document.getElementById('resultsCount').textContent = `Hiển thị ${filtered.length} / ${rawEvents.length} ngày lễ`;
 
       if (filtered.length === 0) {
         container.innerHTML = "<div style='text-align: center; color: var(--text-subtle); padding: 40px;'>Không có ngày lễ nào phù hợp với bộ lọc.</div>";
@@ -949,7 +965,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
           tagHtml = `<span class="tag tag-feast">LỄ KÍNH</span>`;
         } else if ((ev.rank || '').startsWith('Lễ nhớ') || ev.summary.includes('[Lễ nhớ]')) {
           cardClass += " memorial";
-          tagHtml = `<span class="tag tag-memorial">LỄ NHỚ</span>`;
+          tagHtml = `<span class="tag tag-memorial">${escapeHtml(ev.rank || 'Lễ nhớ')}</span>`;
         } else if (ev.summary.includes('CHÚA NHẬT') || ev.is_sunday) {
           tagHtml = `<span class="tag tag-sunday">CHÚA NHẬT</span>`;
         }
@@ -993,9 +1009,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
           <strong>Các cử hành khác trong ngày</strong>
           <ul>${others.map(c => `<li><span class="celebration-rank">${escapeHtml(c.rank || 'Ngày phụng vụ')}:</span> ${escapeHtml(c.title)} ${getVestmentIndicator(c.colors)}</li>`).join('')}</ul>
         </div>` : '';
-        const sourceLink = (ev.source_url || '').startsWith('https://gcatholic.org/calendar/')
-          ? ` · <a href="${escapeHtml(ev.source_url)}" target="_blank" rel="noopener noreferrer">Xem lịch nguồn</a>` : '';
-        const metaHtml = ev.season ? `<div class="day-meta">${escapeHtml(ev.season)}${sourceLink}</div>` : '';
+        const metaHtml = ev.season ? `<div class="day-meta">${escapeHtml(ev.season)}</div>` : '';
 
         return `
           <div class="${cardClass}">

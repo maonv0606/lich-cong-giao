@@ -15,6 +15,16 @@ RANKS = {"T": "Lễ trọng", "K": "Lễ kính", "N": "Lễ nhớ",
 COLORS = {"feastw": "(Tr)", "feastr": "(Đ)", "feastg": "(X)",
           "feastv": "(Tm)", "feastp": "(H)", "feastb": "(Đen)"}
 WEEKDAYS = ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ Nhật"]
+ORDINARY_DAY_TITLE = re.compile(
+    r"^(?:Thứ (?:Hai|Ba|Tư|Năm|Sáu|Bảy) (?:trong tuần|sau)\b"
+    r"|\d{1,2} tháng 12 Mùa Vọng\b|Ngày thứ \S+ trong tuần Bát Nhật\b)",
+    re.IGNORECASE,
+)
+
+
+def is_ordinary_celebration(celebration):
+    # Preserve ranked celebrations, Sundays, Ash Wednesday and the Paschal Triduum.
+    return not celebration["rank_code"] and bool(ORDINARY_DAY_TITLE.match(celebration["title"]))
 
 
 class GCatholicParser(HTMLParser):
@@ -107,7 +117,8 @@ def load_web_events(path, subscription_events):
     events = []
     for day in data["days"]:
         event_date = date.fromisoformat(day["date"])
-        celebrations = [dict(item, rank=RANKS.get(item["rank_code"], ""))
+        celebrations = [dict(item, rank=RANKS.get(item["rank_code"], ""),
+                             is_ordinary=is_ordinary_celebration(item))
                         for item in day["celebrations"]]
         primary = celebrations[0]
         is_solemnity = primary["rank_code"] == "T" or event_date in selected

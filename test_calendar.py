@@ -9,7 +9,7 @@ from aiohttp.test_utils import TestClient, TestServer
 
 import app
 import generate_calendar as calendar
-from web_calendar import GCatholicParser, import_calendar
+from web_calendar import GCatholicParser, import_calendar, is_ordinary_celebration
 from calendar_notification_test import VIETNAM, build_test_calendar, build_timed_test_calendar
 
 
@@ -138,6 +138,22 @@ class CalendarHTTPTests(unittest.IsolatedAsyncioTestCase):
 
 
 class WebCalendarImportTests(unittest.TestCase):
+    def test_ordinary_days_are_hidden_without_hiding_named_or_ranked_celebrations(self):
+        cases = [
+            ('Thứ Hai sau Lễ Hiển Linh', '', True),
+            ('Thứ Tư trong tuần thứ Hai Mùa Quanh Năm', '', True),
+            ('17 tháng 12 Mùa Vọng', '', True),
+            ('Ngày thứ bẩy trong tuần Bát Nhật Lễ Giáng Sinh', '', True),
+            ('Thứ Hai trong tuần Bát Nhật Lễ Phục Sinh', 'T', False),
+            ('Thứ Tư Lễ Tro', '', False),
+            ('Thứ Năm Tuần Thánh', '', False),
+            ('Chúa Nhật thứ Hai Mùa Quanh Năm', '', False),
+            ('Thánh Pha-bi-a-nô, giáo hoàng, tử đạo', 'n', False),
+        ]
+        for title, rank, expected in cases:
+            with self.subTest(title=title):
+                self.assertEqual(is_ordinary_celebration({'title': title, 'rank_code': rank}), expected)
+
     def test_shared_date_rows_preserve_optional_memorials_and_their_colors(self):
         parser = GCatholicParser(2027)
         parser.feed('''<table>

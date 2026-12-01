@@ -10,7 +10,9 @@ Theo đúng bản lịch nguồn, Truyền Tin ở **05/04**, Thăng Thiên ở 
 
 Dữ liệu đầu vào nằm trong `raw_calendar_data.txt`. Chạy `python3 generate_calendar.py` để tạo `catholic_calendar.ics`; máy chủ cũng tạo lại file khi khởi động. Đường dẫn đăng ký `/calendar.ics` giữ nguyên khi thay năm hoặc cập nhật dữ liệu. Mỗi sự kiện có hai nhắc lễ: **20:00 hôm trước** và **07:00 ngày lễ**, theo múi giờ thiết bị.
 
-**Lịch xem trên web được lưu riêng** trong `web_calendar_2027.json`: đủ **365 ngày**, gồm **499 mục cử hành**, với Lễ Trọng, Lễ Kính, Lễ Nhớ, các lễ nhớ tùy ý, Chúa Nhật và ngày thường theo GCatholic. Mỗi ngày hiển thị các cử hành liên quan, bậc lễ, mùa phụng vụ, màu áo và liên kết đến ngày tương ứng trên lịch nguồn. Trang nguồn này không cung cấp bài đọc nên chưa bổ sung bài đọc cho năm 2027.
+**Dữ liệu lịch web được lưu riêng** trong `web_calendar_2027.json`: đủ **365 ngày**, gồm **499 mục cử hành**, với Lễ Trọng, Lễ Kính, Lễ Nhớ, các lễ nhớ tùy ý, Chúa Nhật và ngày thường theo GCatholic. Các thẻ lễ hiển thị bậc lễ, mùa phụng vụ, màu áo và các cử hành liên quan. Trang nguồn này không cung cấp bài đọc nên chưa bổ sung bài đọc cho năm 2027.
+
+Giao diện tự chọn tháng hiện tại theo thiết bị khi mở trang; người dùng vẫn có thể đổi tháng hoặc chọn tất cả các tháng. Các ngày thường được ẩn khỏi danh sách. Nếu một ngày có lễ nhớ tùy ý đi cùng ngày thường, thẻ chỉ hiển thị lễ nhớ và các cử hành liên quan; Chúa Nhật, Thứ Tư Lễ Tro và Tam Nhật Thánh vẫn được giữ lại. Liên kết GCatholic và “Xem lịch nguồn” đã được bỏ khỏi giao diện; thông tin nguồn vẫn được lưu trong dữ liệu và tài liệu dự án. Các thay đổi hiển thị này không sửa feed `.ics`.
 
 Chạy `python3 web_calendar.py` để tải lại dữ liệu GCatholic, sau đó khởi động lại ứng dụng. Lệnh này chỉ cập nhật JSON cho web, **không sửa dữ liệu hoặc file `.ics`**. Dữ liệu được lưu trong dự án nên web không phụ thuộc vào việc tải GCatholic mỗi khi người dùng truy cập.
 
